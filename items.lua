@@ -1,4 +1,138 @@
 return {
+	PlaceObj('ModItemFolder', { 'name', "JAZZ New Gear Loot" }, {
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "JAZZ_NewGear_Beryl",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { item = "Beryl", stack_min = 1, stack_max = 1 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_556_Army", stack_min = 12, stack_max = 24 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "JAZZ_NewGear_MG3",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { item = "MG3", stack_min = 1, stack_max = 1 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_762x51_Army", stack_min = 12, stack_max = 24 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "JAZZ_NewGear_MG4",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { item = "MG4", stack_min = 1, stack_max = 1 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_556_Army", stack_min = 14, stack_max = 30 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "JAZZ_NewGear_Negev",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { item = "Negev", stack_min = 1, stack_max = 1 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_556_Army", stack_min = 14, stack_max = 30 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "JAZZ_NewGear_MG5",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { item = "MG5", stack_min = 1, stack_max = 1 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_762x51_Army", stack_min = 12, stack_max = 24 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "JAZZ_NewGear_Winchester1887",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { item = "Winchester1887", stack_min = 1, stack_max = 1 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_12gauge_Buckshot", stack_min = 5, stack_max = 10 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "JAZZ_NewGear_Saiga12",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { item = "Saiga12", stack_min = 1, stack_max = 1 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_12gauge_Buckshot", stack_min = 6, stack_max = 12 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "JAZZ_NewGear_Mossberg500",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { item = "Mossberg500", stack_min = 1, stack_max = 1 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_12gauge_Buckshot", stack_min = 5, stack_max = 10 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "JAZZ_NewGear_KS23",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { item = "KS23", stack_min = 1, stack_max = 1 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_23mm_Buckshot", stack_min = 3, stack_max = 6 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_23mm_Slug", stack_min = 2, stack_max = 3, generate_chance = 40 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "JAZZ_NewGear_VKS",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { item = "VKS", stack_min = 1, stack_max = 1 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_127x55_STs130", stack_min = 3, stack_max = 6 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "JAZZ_NewGear_JAZZ_GP25_Launcher",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_GP25_Launcher", stack_min = 1, stack_max = 1 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_VOG25", stack_min = 1, stack_max = 2 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_VOG25P", stack_min = 1, stack_max = 1, generate_chance = 30 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_7G21", stack_min = 1, stack_max = 1, generate_chance = 24 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_VDG40", stack_min = 1, stack_max = 1, generate_chance = 32 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "JAZZ_NewGear_HK69A1",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { item = "HK69A1", stack_min = 1, stack_max = 1 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_M433", stack_min = 1, stack_max = 2 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_M576", stack_min = 1, stack_max = 1, generate_chance = 35 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_M583A1", stack_min = 1, stack_max = 1, generate_chance = 26 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "JAZZ_NewGear_GM94",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { item = "GM94", stack_min = 1, stack_max = 1 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_GM94", stack_min = 1, stack_max = 2 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_VGM93400", stack_min = 1, stack_max = 1, generate_chance = 35 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "JAZZ_NewGear_M1A1Bazooka",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { item = "M1A1Bazooka", stack_min = 1, stack_max = 1 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_M1A1Bazooka", stack_min = 1, stack_max = 2 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "JAZZ_NewGear_CarlGustafM2",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { item = "CarlGustafM2", stack_min = 1, stack_max = 1 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_CarlGustafM2", stack_min = 1, stack_max = 2 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "JAZZ_NewGear_RPG22",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { item = "RPG22", stack_min = 1, stack_max = 1 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "JAZZ_NewGear_Panzerfaust3",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { item = "Panzerfaust3", stack_min = 1, stack_max = 1 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_Panzerfaust3", stack_min = 1, stack_max = 2 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "JAZZ_NewGear_M202FLASH",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { item = "M202FLASH", stack_min = 1, stack_max = 1 }),
+			PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_M202FLASH", stack_min = 1, stack_max = 1 }),
+		}),
+	}),
 	PlaceObj('ModItemFolder', {
 		'name', "CleanVanilla",
 	}, {
@@ -7333,6 +7467,9 @@ return {
 					comment = "T1-1",
 					group = "Default",
 					id = "RPG7Ammo",
+					PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_PG7VL", stack_min = 1, stack_max = 1, generate_chance = 28 }),
+					PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_OG7", stack_min = 1, stack_max = 1, generate_chance = 26 }),
+					PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_TBG7", stack_min = 1, stack_max = 1, generate_chance = 12 }),
 					loot = "all",
 					PlaceObj('LootEntryInventoryItem', {
 						item = "Warhead_Frag",
@@ -7425,7 +7562,7 @@ return {
 					}),
 				}),
 				PlaceObj('ModItemLootDef', {
-					Comment = "Disposable LAW; embedded Warhead_Frag",
+					Comment = "Disposable LAW; embedded JAZZ_AMMO_M72LAW",
 					comment = "T2-1",
 					group = "Default",
 					id = "M72LAW",
@@ -54277,6 +54414,7 @@ PlaceObj('LootEntryLootDef', {
 						Comment = "JAZZ-UNITS-003 generated",
 						group = "Default",
 						id = "Veteran_Firearm",
+						PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_Beryl", weight = 12000, game_conditions = { PlaceObj('QuestIsVariableNum', { Amount = 31, Prop = "JAZZ_Legion_Tier", QuestId = "JAZZ_LegionTier" }) } }),
 						PlaceObj('LootEntryLootDef', {
 							game_conditions = {
 								PlaceObj('QuestIsVariableNum', {
@@ -61939,6 +62077,9 @@ PlaceObj('LootEntryLootDef', {
 						Comment = "JAZZ-UNITS-003 generated",
 						group = "Default",
 						id = "Gunner_Firearm",
+						PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_MG3", weight = 3000, game_conditions = { PlaceObj('QuestIsVariableNum', { Amount = 25, Prop = "JAZZ_Legion_Tier", QuestId = "JAZZ_LegionTier" }) } }),
+						PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_MG4", weight = 2500, game_conditions = { PlaceObj('QuestIsVariableNum', { Amount = 31, Prop = "JAZZ_Legion_Tier", QuestId = "JAZZ_LegionTier" }) } }),
+						PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_Negev", weight = 2100, game_conditions = { PlaceObj('QuestIsVariableNum', { Amount = 32, Prop = "JAZZ_Legion_Tier", QuestId = "JAZZ_LegionTier" }) } }),
 						PlaceObj('LootEntryLootDef', {
 							game_conditions = {
 								PlaceObj('QuestIsVariableNum', {
@@ -62822,6 +62963,9 @@ PlaceObj('LootEntryLootDef', {
 						Comment = "JAZZ-UNITS-003 generated",
 						group = "Default",
 						id = "VeteranGunner_Firearm",
+						PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_MG3", weight = 10000, game_conditions = { PlaceObj('QuestIsVariableNum', { Amount = 31, Prop = "JAZZ_Legion_Tier", QuestId = "JAZZ_LegionTier" }) } }),
+						PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_MG4", weight = 9000, game_conditions = { PlaceObj('QuestIsVariableNum', { Amount = 31, Prop = "JAZZ_Legion_Tier", QuestId = "JAZZ_LegionTier" }) } }),
+						PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_Negev", weight = 8000, game_conditions = { PlaceObj('QuestIsVariableNum', { Amount = 32, Prop = "JAZZ_Legion_Tier", QuestId = "JAZZ_LegionTier" }) } }),
 						PlaceObj('LootEntryLootDef', {
 							game_conditions = {
 								PlaceObj('QuestIsVariableNum', {
@@ -67281,6 +67425,11 @@ PlaceObj('LootEntryLootDef', {
 					PlaceObj('ModItemLootDef', {
 						group = "Default",
 						id = "Rocketeer_Launcher",
+						PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_M1A1Bazooka", weight = 3000, game_conditions = { PlaceObj('QuestIsVariableNum', { Amount = 23, Prop = "JAZZ_Legion_Tier", QuestId = "JAZZ_LegionTier" }) } }),
+						PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_CarlGustafM2", weight = 2100, game_conditions = { PlaceObj('QuestIsVariableNum', { Amount = 31, Prop = "JAZZ_Legion_Tier", QuestId = "JAZZ_LegionTier" }) } }),
+						PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_RPG22", weight = 3600, game_conditions = { PlaceObj('QuestIsVariableNum', { Amount = 25, Prop = "JAZZ_Legion_Tier", QuestId = "JAZZ_LegionTier" }) } }),
+						PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_Panzerfaust3", weight = 1600, game_conditions = { PlaceObj('QuestIsVariableNum', { Amount = 32, Prop = "JAZZ_Legion_Tier", QuestId = "JAZZ_LegionTier" }) } }),
+						PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_M202FLASH", weight = 700, game_conditions = { PlaceObj('QuestIsVariableNum', { Amount = 33, Prop = "JAZZ_Legion_Tier", QuestId = "JAZZ_LegionTier" }) } }),
 						PlaceObj('LootEntryLootDef', {
 							loot_def = "RPG",
 							weight = 70000,
@@ -75170,6 +75319,7 @@ PlaceObj('LootEntryLootDef', {
 					PlaceObj('ModItemLootDef', {
 						group = "Default",
 						id = "LegionT2_Shotgun",
+						PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_Winchester1887", weight = 1800, game_conditions = { PlaceObj('QuestIsVariableNum', { Amount = 21, Prop = "JAZZ_Legion_Tier", QuestId = "JAZZ_LegionTier" }) } }),
 						PlaceObj('LootEntryLootDef', {
 							comment = "T2-1",
 							loot_def = "Shotguns_Ithaca",
@@ -75212,6 +75362,7 @@ PlaceObj('LootEntryLootDef', {
 					PlaceObj('ModItemLootDef', {
 						group = "Default",
 						id = "LegionT3_Shotgun",
+						PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_Saiga12", weight = 1500, game_conditions = { PlaceObj('QuestIsVariableNum', { Amount = 32, Prop = "JAZZ_Legion_Tier", QuestId = "JAZZ_LegionTier" }) } }),
 						PlaceObj('LootEntryLootDef', {
 							comment = "T3-1",
 							game_conditions = {
@@ -76133,6 +76284,9 @@ PlaceObj('LootEntryLootDef', {
 					PlaceObj('ModItemLootDef', {
 						group = "Default",
 						id = "LegionGL",
+						PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_JAZZ_GP25_Launcher", weight = 300, game_conditions = { PlaceObj('QuestIsVariableNum', { Amount = 23, Prop = "JAZZ_Legion_Tier", QuestId = "JAZZ_LegionTier" }) } }),
+						PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_HK69A1", weight = 300, game_conditions = { PlaceObj('QuestIsVariableNum', { Amount = 24, Prop = "JAZZ_Legion_Tier", QuestId = "JAZZ_LegionTier" }) } }),
+						PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_GM94", weight = 200, game_conditions = { PlaceObj('QuestIsVariableNum', { Amount = 32, Prop = "JAZZ_Legion_Tier", QuestId = "JAZZ_LegionTier" }) } }),
 						PlaceObj('LootEntryLootDef', {
 							comment = "T1-1",
 							loot_def = "M79",
@@ -76760,6 +76914,7 @@ PlaceObj('LootEntryLootDef', {
 						PlaceObj('ModItemLootDef', {
 							group = "Default",
 							id = "Army_SniperRifle",
+							PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_VKS", weight = 1500 }),
 							PlaceObj('LootEntryLootDef', {
 								loot_def = "ArmySR_FRF2",
 								weight = 100000,
@@ -76843,6 +76998,7 @@ PlaceObj('LootEntryLootDef', {
 						PlaceObj('ModItemLootDef', {
 							group = "Default",
 							id = "ArmyElite_MG",
+							PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_MG5", weight = 6000 }),
 							PlaceObj('LootEntryLootDef', {
 								loot_def = "ArmyEliteMG_FNMAG",
 								weight = 25000,
@@ -76927,6 +77083,7 @@ PlaceObj('LootEntryLootDef', {
 						PlaceObj('ModItemLootDef', {
 							group = "Default",
 							id = "Army_Shotgun",
+							PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_KS23", weight = 9000 }),
 							PlaceObj('LootEntryLootDef', {
 								loot_def = "ArmyShotgun_Ithaca",
 								weight = 100000,
@@ -79050,6 +79207,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 						comment = "HK33 M4 M16A4 AKM FAL Tac",
 						group = "Default",
 						id = "Adonis_AssaultRifle",
+						PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_Beryl", weight = 1800 }),
 						PlaceObj('LootEntryLootDef', {
 							loot_def = "Adonis_HK33",
 							weight = 8000,
@@ -79325,6 +79483,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 						comment = "SPAS BENELLI",
 						group = "Default",
 						id = "Adonis_Shotgun",
+						PlaceObj('LootEntryLootDef', { loot_def = "JAZZ_NewGear_Mossberg500", weight = 1500 }),
 						PlaceObj('LootEntryLootDef', {
 							loot_def = "Adonis_SPAS12",
 							weight = 5000,
