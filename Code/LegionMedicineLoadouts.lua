@@ -30,10 +30,11 @@ local function lEnsureLootItem(loot_def, item_id, chance, stack_min, stack_max)
 	local max_stack = stack_max or min_stack
 	local entry = lFindLootItem(loot_def, item_id)
 	if entry then
-		entry.generate_chance = chance
+		-- Never downgrade authored medic loadouts (e.g. Bonemaker_Inventory 100% 1..10 bandages).
+		entry.generate_chance = Max(entry.generate_chance or 100, chance)
 		entry.drop_chance = 100
-		entry.stack_min = min_stack
-		entry.stack_max = max_stack
+		entry.stack_min = Max(entry.stack_min or 1, min_stack)
+		entry.stack_max = Max(entry.stack_max or entry.stack_min or 1, max_stack)
 		return entry
 	end
 	entry = PlaceObj("LootEntryInventoryItem", {
