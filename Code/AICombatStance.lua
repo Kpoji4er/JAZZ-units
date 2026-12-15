@@ -916,7 +916,9 @@ function JazzAI_PickCombatStance(unit, proto_context, opts)
 	local prev = archetype
 
 	if family == "Leader" then
-		if JazzAI_WriteOfficerAura then
+		if JazzAI_RefreshOfficerAurasForTeam and unit.team then
+			JazzAI_RefreshOfficerAurasForTeam(unit.team)
+		elseif JazzAI_WriteOfficerAura then
 			JazzAI_WriteOfficerAura(unit)
 		end
 	end
@@ -983,9 +985,10 @@ function JazzAI_PickCombatStance(unit, proto_context, opts)
 				end
 			end
 		else
+			local flare_push = (JazzAI_FlarePushUntil and g_Combat and (g_Combat.current_turn or 0) <= JazzAI_FlarePushUntil)
+				or (unit.ai_context and unit.ai_context.jazz_flare_push)
 			local want_push = not (directive == "FallBack")
-				and (directive == "Push" or JazzAI_NeedPush(unit, enemy, dist)
-					or (unit.ai_context and unit.ai_context.jazz_flare_push))
+				and (directive == "Push" or JazzAI_NeedPush(unit, enemy, dist) or flare_push)
 			if want_push and is_pusher then
 				archetype = prefix .. "Assaulter"
 			end

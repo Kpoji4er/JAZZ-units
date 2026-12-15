@@ -561,7 +561,7 @@ function Jazz_OnHealPractice(patient, hp, healer)
 end
 
 local function lCapLeadershipXp(leader, base)
-	if not leader then return 0 end
+	if not lIsLivingMerc(leader) then return 0 end
 	if not g_Combat then return Jazz_AwardLeadershipPractice(leader, base) end
 	local turn = g_Combat.current_turn or 0
 	local last = tonumber(lGetFlag(leader, kLeadXpTurnFlag)) or -1
@@ -617,10 +617,11 @@ function Jazz_OnGainStatPractice(unit, stat, amount, reason)
 	end
 	if reason == "Training" then
 		Jazz_AwardWisdomPractice(unit, 20)
+	elseif reason == "Studying" then
+		Jazz_AwardWisdomPractice(unit, 12)
 	else
 		Jazz_AwardWisdomPractice(unit, 8)
 	end
-	if reason == "Studying" then Jazz_AwardWisdomPractice(unit, 12) end
 end
 
 local function lClearOncePerMapVisit()
@@ -700,10 +701,10 @@ local function lInstallMercStatsWrap()
 		end
 		return items
 	end
-	rawset(_G, "g_JAZZ_U009_MercStatsItemsFn", wrapped)
 	function MercStatsItems(context)
 		return wrapped(context)
 	end
+	rawset(_G, "g_JAZZ_U009_MercStatsItemsFn", MercStatsItems)
 end
 
 -- PDAAimEvaluation / hired dossier bars use PDAAttributeRollover, not MercStatsItems.
@@ -737,14 +738,13 @@ local function lInstallAttributeRolloverWrap()
 		end
 		return lComposePracticeHelp(text, extra)
 	end
-	rawset(_G, "g_JAZZ_U009_GetRolloverTextFn", wrapped)
 	function XContextWindow:GetRolloverText(...)
 		return wrapped(self, ...)
 	end
+	rawset(_G, "g_JAZZ_U009_GetRolloverTextFn", cls.GetRolloverText)
 end
 
 local function lInstallCoreWraps()
-	lInstallSetPrerequisiteWrap("SetPrerequisiteState")
 	lInstallSetPrerequisiteWrap("SetPrerequisiteState")
 
 	local unit_cls = rawget(_G, "Unit")
@@ -789,19 +789,14 @@ local function lInstallCoreWraps()
 		if unit and g_Combat then Jazz_OnMovePractice(unit, 0, 1, false, false) end
 	end
 	lWrapCombatAction("JumpOver", vault_after)
-	lWrapCombatAction("JumpOver", vault_after)
-	lWrapCombatAction("DropDown", vault_after)
 	lWrapCombatAction("DropDown", vault_after)
 	lWrapCombatAction("Climb", vault_after)
-	lWrapCombatAction("Climb", vault_after)
-	lWrapCombatAction("VaultOver", vault_after)
 	lWrapCombatAction("VaultOver", vault_after)
 	local function lOnMyTarget(unit)
 		if unit then
 			Jazz_AwardLeadershipPractice(unit, Jazz_LeadershipActivePerks.OnMyTarget or 20)
 		end
 	end
-	lWrapCombatAction("OnMyTarget", lOnMyTarget)
 	lWrapCombatAction("OnMyTarget", lOnMyTarget)
 
 	local inv = rawget(_G, "UnitInventory")

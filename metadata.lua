@@ -69,6 +69,8 @@ return PlaceObj('ModDef', {
 		"UnitData/JAZZ_Legion_ArmorTest_6b7Helm.lua",
 
 		"UnitData/JAZZ_Legion_ArmorTest_PASGTHelm.lua",
+		"UnitData/JAZZ_Legion_ArmorTest_PASGT.lua",
+		"UnitData/JAZZ_Legion_ArmorTest_RBA.lua",
 
 		"UnitData/JAZZ_Legion_ArmorTest_Stahlhelm.lua",
 
@@ -483,6 +485,8 @@ return PlaceObj('ModDef', {
 		PlaceObj('ModResourcePreset', { 'Class', "UnitDataCompositeDef", 'Id', "JAZZ_Legion_ArmorTest_6b7Helm", 'ClassDisplayName', "Unit" }),
 
 		PlaceObj('ModResourcePreset', { 'Class', "UnitDataCompositeDef", 'Id', "JAZZ_Legion_ArmorTest_PASGTHelm", 'ClassDisplayName', "Unit" }),
+		PlaceObj('ModResourcePreset', { 'Class', "UnitDataCompositeDef", 'Id', "JAZZ_Legion_ArmorTest_PASGT", 'ClassDisplayName', "Unit" }),
+		PlaceObj('ModResourcePreset', { 'Class', "UnitDataCompositeDef", 'Id', "JAZZ_Legion_ArmorTest_RBA", 'ClassDisplayName', "Unit" }),
 
 		PlaceObj('ModResourcePreset', { 'Class', "UnitDataCompositeDef", 'Id', "JAZZ_Legion_ArmorTest_Stahlhelm", 'ClassDisplayName', "Unit" }),
 

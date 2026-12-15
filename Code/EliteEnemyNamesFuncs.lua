@@ -114,9 +114,9 @@ function SanitizeEliteUnitNamesForSave()
 	end
 end
 
-local OrigGenerateEliteUnitName = GenerateEliteUnitName
+g_JAZZ_BaseGenerateEliteUnitName = rawget(_G, "g_JAZZ_BaseGenerateEliteUnitName") or GenerateEliteUnitName
 function GenerateEliteUnitName(unit)
-	OrigGenerateEliteUnitName(unit)
+	g_JAZZ_BaseGenerateEliteUnitName(unit)
 	if unit then
 		unit.Name = MakeSaveableUnitName(unit.Name)
 	end
