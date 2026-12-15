@@ -1,6 +1,226 @@
 return {
 	PlaceObj('ModItemFolder', { 'name', "JAZZ New Gear Loot" }, {
 		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "Elite_MeleeLegs",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "LegionLegsHeavyArmor" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "Elite_MeleeTorso",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "LegionTorsoHeavyArmor" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "Elite_RaiderHead",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "LegionHelmetsHeavyArmor" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "Elite_RaiderTorso",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "LegionTorsoHeavyArmor" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "Strong_MeleeTorso",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "LegionTorsoMiddleArmor" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "Strong_RaiderTorso",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "LegionTorsoMiddleArmor" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "Noob_ReconTorso",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "LegionTorsoReconArmor" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "Noob_762x39",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "762x39_ar_ammo" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "LegionElite_Luger",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "Pistols_Luger" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "LegionNoob_Pistol",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "Pistols_Makarov" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "LegionNoob_Shotguns",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "Crusher_Firearm" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "LegionStrong_Shotguns",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "SkullCrusher_Firearm" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "LegionElite_Shotguns",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "Punisher_Firearm" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "LegionNoob_MG",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "Gunner_Firearm" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "LegionStrong_MG",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "AssaultGunner_Firearm" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "LegionStrong_SharpRifles",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "Marksman_Firearm" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "Legion_GoonStrong_Weapon",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "Marauder_Firearm" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "Legion_GoonElite_Weapon",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "Raider_Firearm" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "Legion_RaiderNoob_Weapon",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "Rifleman_Firearm" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "Elite_9x19",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_9x19_AP", stack_min = 15, stack_max = 30 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "Elite_45ACP",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_45ACP_P", stack_min = 14, stack_max = 28 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "Elite_9x39",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_9x39_AP", stack_min = 20, stack_max = 40 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "Elite_762x51_Sniper",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_762x51_Match", stack_min = 10, stack_max = 20 }),
+			PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_762x51_AP", stack_min = 10, stack_max = 20 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "Noob_50BMG",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_50BMG_Basic", stack_min = 10, stack_max = 20 }),
+			PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_50BMG_APIT", stack_min = 5, stack_max = 10 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "50bmg_sniper_ammo",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_50BMG_Basic", stack_min = 10, stack_max = 20 }),
+			PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_50BMG_APIT", stack_min = 5, stack_max = 10 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "57_smg_ammo",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_57_JHP", stack_min = 30, stack_max = 50 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "57_smg_ammo_ap",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_57_AP", stack_min = 30, stack_max = 50 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "46_smg_ammo",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_46_FMJ", stack_min = 30, stack_max = 60 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "46_smg_ammo_ap",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_46_AP", stack_min = 30, stack_max = 60 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "50ae_pistol_ammo",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_50AE_FMJ", stack_min = 14, stack_max = 28 }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "Noob_792_Machinegun",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "792x57_mg_ammo" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - General",
+			id = "Adonis_F2000",
+			loot = "all",
+			PlaceObj('LootEntryInventoryItem', { item = "F2000", stack_min = 1, stack_max = 1 }),
+			PlaceObj('LootEntryLootDef', { loot_def = "Adonis_556" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "Elite_GoonTorso",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "LegionTorsoHeavyArmor" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "Elite_GoonLegs",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "LegionLegsHeavyArmor" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "Elite_GoonHead",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "LegionHelmetsHeavyArmor" }),
+		}),
+		PlaceObj('ModItemLootDef', {
+			group = "Enemy - Legion",
+			id = "Legion_T1Gren_chance",
+			loot = "all",
+			PlaceObj('LootEntryLootDef', { loot_def = "Legion_Grenade_50pc" }),
+		}),
+		PlaceObj('ModItemLootDef', {
 			group = "Enemy - General",
 			id = "JAZZ_NewGear_Beryl",
 			loot = "all",
@@ -3439,7 +3659,7 @@ return {
 					id = "Pistols_SWModel5906",
 					loot = "all",
 					PlaceObj('LootEntryInventoryItem', {
-						item = "SWModel52",
+						item = "SWModel5906",
 						stack_max = 1,
 						stack_min = 1,
 					}),
@@ -4018,7 +4238,8 @@ return {
 					loot = "all",
 					PlaceObj('LootEntryUpgradedWeapon', {
 						upgrades = {
-							"JAZZ_LaserDot",
+							"JAZZ_Rail_MP5K",
+							"JAZZ_Reflex_Open",
 						},
 						weapon = "MP5K",
 					}),
@@ -4581,6 +4802,7 @@ return {
 					loot = "all",
 					PlaceObj('LootEntryUpgradedWeapon', {
 						upgrades = {
+							"JAZZ_Rail_MP5K",
 							"JAZZ_Reflex_Closed",
 						},
 						weapon = "MP5A2",
@@ -4627,6 +4849,7 @@ return {
 					loot = "all",
 					PlaceObj('LootEntryUpgradedWeapon', {
 						upgrades = {
+							"JAZZ_Rail_MP5K",
 							"JAZZ_Reflex_Closed",
 						},
 						weapon = "MP5A4",
@@ -6572,6 +6795,7 @@ return {
 					PlaceObj('LootEntryUpgradedWeapon', {
 						upgrades = {
 							"JAZZ_M14_SniperKit",
+							"JAZZ_Rail_M14",
 							"JAZZ_Scope_M21_ART",
 						},
 						weapon = "M14SAW",
@@ -6589,6 +6813,7 @@ return {
 					PlaceObj('LootEntryUpgradedWeapon', {
 						upgrades = {
 							"JAZZ_M14_SniperKit",
+							"JAZZ_Rail_M14",
 							"JAZZ_CombatScope_2x",
 						},
 						weapon = "M14SAW",
@@ -6606,6 +6831,7 @@ return {
 					PlaceObj('LootEntryUpgradedWeapon', {
 						upgrades = {
 							"JAZZ_M14_SniperKit",
+							"JAZZ_Rail_M14",
 							"JAZZ_Scope_6x",
 						},
 						weapon = "M14SAW",
@@ -6623,6 +6849,7 @@ return {
 					PlaceObj('LootEntryUpgradedWeapon', {
 						upgrades = {
 							"JAZZ_M14_SniperKit",
+							"JAZZ_Rail_M14",
 							"JAZZ_Scope_Scout",
 							"JAZZ_Suppressor",
 						},
@@ -6641,6 +6868,7 @@ return {
 					PlaceObj('LootEntryUpgradedWeapon', {
 						upgrades = {
 							"JAZZ_M14_SniperKit",
+							"JAZZ_Rail_M14",
 							"JAZZ_Scope_12x",
 						},
 						weapon = "M14SAW",
@@ -6889,7 +7117,7 @@ return {
 					PlaceObj('LootEntryUpgradedWeapon', {
 						upgrades = {
 							"JAZZ_Conversion_Gewehr",
-							"JAZZ_Scope_ZF4",
+							"JAZZ_K98_ZF39",
 						},
 						weapon = "Gewehr98",
 					}),
@@ -7058,7 +7286,7 @@ return {
 						stack_min = 1,
 					}),
 					PlaceObj('LootEntryLootDef', {
-						loot_def = "762x51_ar_ammo_tracer",
+						loot_def = "556_ar_ammo_tracer",
 					}),
 				}),
 				PlaceObj('ModItemLootDef', {
@@ -7074,7 +7302,7 @@ return {
 						weapon = "U100",
 					}),
 					PlaceObj('LootEntryLootDef', {
-						loot_def = "762x51_mg_ammo",
+						loot_def = "556_mg_ammo",
 					}),
 				}),
 				PlaceObj('ModItemLootDef', {
@@ -7495,7 +7723,7 @@ return {
 						comment = "T3",
 						game_conditions = {
 							PlaceObj('QuestIsVariableNum', {
-								Amount = 3,
+								Amount = 31,
 								Prop = "JAZZ_Legion_Tier",
 								QuestId = "JAZZ_LegionTier",
 							}),
@@ -7507,7 +7735,7 @@ return {
 						comment = "T4",
 						game_conditions = {
 							PlaceObj('QuestIsVariableNum', {
-								Amount = 4,
+								Amount = 41,
 								Prop = "JAZZ_Legion_Tier",
 								QuestId = "JAZZ_LegionTier",
 							}),
@@ -11122,7 +11350,7 @@ return {
 						stack_min = 1,
 					}),
 					PlaceObj('LootEntryInventoryItem', {
-						item = "JAZZ_AMMO_44CAL_JHP",
+						item = "JAZZ_AMMO_357_JHP",
 						stack_max = 12,
 						stack_min = 12,
 					}),
@@ -12001,7 +12229,7 @@ return {
 					}),
 					PlaceObj('LootEntryInventoryItem', {
 						Double = true,
-						item = "JAZZ_AMMO_38special_FMJ",
+						item = "JAZZ_AMMO_44CAL_FMJ",
 						stack_max = 24,
 						stack_min = 24,
 					}),
@@ -12037,7 +12265,7 @@ return {
 						weapon = "DesertEagle",
 					}),
 					PlaceObj('LootEntryInventoryItem', {
-						item = "JAZZ_AMMO_50AE_FMJ",
+						item = "JAZZ_AMMO_44CAL_FMJ",
 						stack_max = 24,
 						stack_min = 24,
 					}),
@@ -16238,7 +16466,7 @@ return {
 					}),
 					PlaceObj('LootEntryInventoryItem', {
 						Double = true,
-						item = "JAZZ_AMMO_44CAL_FMJ",
+						item = "JAZZ_AMMO_357_FMJ",
 						stack_max = 24,
 						stack_min = 24,
 					}),
@@ -16845,7 +17073,7 @@ return {
 					loot = "all",
 					PlaceObj('LootEntryInventoryItem', { item = "JazzArmor_LeatherJacketBlk" }),
 					PlaceObj('LootEntryInventoryItem', { item = "DragunovSVD", stack_max = 1, stack_min = 1 }),
-					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_762x51_Match", stack_max = 20, stack_min = 20 }),
+					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_762x54_Match", stack_max = 20, stack_min = 20 }),
 					PlaceObj('LootEntryInventoryItem', { item = "JAZZ_CombatScope_2x" }),
 					PlaceObj('LootEntryInventoryItem', { item = "JAZZ_Bandage", stack_min = 1, stack_max = 1 }),
 				}),
@@ -17113,7 +17341,7 @@ return {
 					PlaceObj('LootEntryInventoryItem', { item = "JazzArmor_LeatherArmor" }),
 					PlaceObj('LootEntryInventoryItem', { item = "Lockpick", stack_max = 1, stack_min = 1 }),
 					PlaceObj('LootEntryInventoryItem', { item = "Scorpion", stack_max = 1, stack_min = 1 }),
-					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_762x25_FMJ", stack_max = 30, stack_min = 30 }),
+					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_9x18_FMJ", stack_max = 30, stack_min = 30 }),
 					PlaceObj('LootEntryInventoryItem', { item = "Parts", stack_max = 15, stack_min = 15 }),
 					PlaceObj('LootEntryInventoryItem', { item = "JAZZ_Bandage", stack_min = 1, stack_max = 1 }),
 				}),
@@ -17215,7 +17443,7 @@ return {
 					PlaceObj('LootEntryInventoryItem', { item = "JazzArmor_LeatherArmor" }),
 					PlaceObj('LootEntryInventoryItem', { item = "Knife", stack_max = 1, stack_min = 1 }),
 					PlaceObj('LootEntryInventoryItem', { item = "Winchester1894", stack_max = 1, stack_min = 1 }),
-					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_30_FMJ", stack_max = 16, stack_min = 16 }),
+					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_44CAL_FMJ", stack_max = 16, stack_min = 16 }),
 				}),
 				PlaceObj('ModItemLootDef', {
 					Comment = "merc",
@@ -17224,7 +17452,7 @@ return {
 					loot = "all",
 					PlaceObj('LootEntryInventoryItem', { item = "Knife", stack_max = 1, stack_min = 1 }),
 					PlaceObj('LootEntryInventoryItem', { item = "Winchester1894", stack_max = 1, stack_min = 1 }),
-					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_30_P", stack_max = 12, stack_min = 12 }),
+					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_44CAL_JHP", stack_max = 12, stack_min = 12 }),
 				}),
 				PlaceObj('ModItemLootDef', {
 					Comment = "merc",
@@ -17295,7 +17523,7 @@ return {
 					PlaceObj('LootEntryInventoryItem', { item = "PipeBomb", stack_max = 1, stack_min = 1 }),
 					PlaceObj('LootEntryInventoryItem', { item = "TNT", stack_max = 2, stack_min = 2 }),
 					PlaceObj('LootEntryInventoryItem', { item = "Winchester1894", stack_max = 1, stack_min = 1 }),
-					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_30_FMJ", stack_max = 16, stack_min = 16 }),
+					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_44CAL_FMJ", stack_max = 16, stack_min = 16 }),
 					PlaceObj('LootEntryInventoryItem', { item = "JAZZ_Bandage", stack_min = 1, stack_max = 1 }),
 				}),
 				PlaceObj('ModItemLootDef', {
@@ -17398,7 +17626,7 @@ return {
 					PlaceObj('LootEntryInventoryItem', { item = "JazzArmor_CamoBalaclava" }),
 					PlaceObj('LootEntryInventoryItem', { item = "Knife_Balanced", stack_max = 3, stack_min = 3 }),
 					PlaceObj('LootEntryInventoryItem', { item = "Scorpion", stack_max = 1, stack_min = 1 }),
-					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_762x25_FMJ", stack_max = 24, stack_min = 24 }),
+					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_9x18_FMJ", stack_max = 24, stack_min = 24 }),
 					PlaceObj('LootEntryInventoryItem', { item = "JAZZ_Bandage", stack_min = 1, stack_max = 1 }),
 				}),
 				PlaceObj('ModItemLootDef', {
@@ -17624,7 +17852,7 @@ return {
 					PlaceObj('LootEntryInventoryItem', { item = "PipeBomb", stack_max = 1, stack_min = 1 }),
 					PlaceObj('LootEntryInventoryItem', { item = "Combination_Detonator_Time" }),
 					PlaceObj('LootEntryInventoryItem', { item = "Winchester1894", stack_max = 1, stack_min = 1 }),
-					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_30_P", stack_max = 12, stack_min = 12 }),
+					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_44CAL_JHP", stack_max = 12, stack_min = 12 }),
 				}),
 				PlaceObj('ModItemLootDef', {
 					Comment = "merc",
@@ -17672,7 +17900,7 @@ return {
 					id = "JAZZ_Kulba20",
 					loot = "all",
 					PlaceObj('LootEntryInventoryItem', { item = "Winchester1894", stack_max = 1, stack_min = 1 }),
-					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_30_P", stack_max = 30, stack_min = 30 }),
+					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_44CAL_JHP", stack_max = 30, stack_min = 30 }),
 				}),
 				PlaceObj('ModItemLootDef', {
 					Comment = "merc",
@@ -17827,7 +18055,7 @@ return {
 					id = "JAZZ_Lucky20",
 					loot = "all",
 					PlaceObj('LootEntryInventoryItem', { item = "Winchester1894", stack_max = 1, stack_min = 1 }),
-					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_30_P", stack_max = 20, stack_min = 20 }),
+					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_44CAL_JHP", stack_max = 20, stack_min = 20 }),
 				}),
 				PlaceObj('ModItemLootDef', {
 					Comment = "merc",
@@ -17923,7 +18151,7 @@ return {
 					id = "JAZZ_Eskimo20",
 					loot = "all",
 					PlaceObj('LootEntryInventoryItem', { item = "Winchester1894", stack_max = 1, stack_min = 1 }),
-					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_30_P", stack_max = 12, stack_min = 12 }),
+					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_44CAL_JHP", stack_max = 12, stack_min = 12 }),
 				}),
 				PlaceObj('ModItemLootDef', {
 					Comment = "merc",
@@ -18152,7 +18380,7 @@ return {
 					loot = "all",
 					PlaceObj('LootEntryInventoryItem', { item = "JazzArmor_PoliceVest" }),
 					PlaceObj('LootEntryInventoryItem', { item = "Galil", stack_max = 1, stack_min = 1 }),
-					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_556_FMJ", stack_max = 60, stack_min = 60 }),
+					PlaceObj('LootEntryInventoryItem', { Double = true, item = "JAZZ_AMMO_762x51_FMJ", stack_max = 60, stack_min = 60 }),
 					PlaceObj('LootEntryInventoryItem', { item = "JAZZ_Bandage", stack_min = 1, stack_max = 1 }),
 				}),
 				PlaceObj('ModItemLootDef', {
@@ -18659,6 +18887,7 @@ return {
 				PlaceObj('LootEntryUpgradedWeapon', {
 					guaranteed = true,
 					upgrades = {
+						"JAZZ_MP5_HandguardRIS",
 						"JAZZ_PistolSuppressor",
 						"JAZZ_Flashlight",
 					},
@@ -18790,7 +19019,7 @@ return {
 					weight = 700000,
 				}),
 				PlaceObj('LootEntryInventoryItem', {
-					item = "_12gauge_Breacher",
+					item = "JAZZ_AMMO_12gauge_Buckshot",
 					stack_max = 10,
 					stack_min = 10,
 					weight = 700000,
@@ -18920,7 +19149,7 @@ return {
 					id = "Drop_9mm_HP",
 					loot = "all",
 					PlaceObj('LootEntryInventoryItem', {
-						item = "_9mm_HP",
+						item = "JAZZ_AMMO_9x19_JHP",
 						stack_max = 60,
 						stack_min = 30,
 					}),
@@ -19343,7 +19572,7 @@ return {
 				id = "Bunker_MP40_add_ammo",
 				loot = "all",
 				PlaceObj('LootEntryInventoryItem', {
-					item = "JAZZ_AMMO_792_FMJ",
+					item = "JAZZ_AMMO_9x19_FMJ",
 					stack_max = 60,
 					stack_min = 30,
 				}),
@@ -19455,7 +19684,7 @@ return {
 					Condition = 75,
 					upgrades = {
 						"JAZZ_Conversion_Gewehr",
-						"JAZZ_Scope_ZF4",
+						"JAZZ_K98_ZF39",
 					},
 					weapon = "Gewehr98",
 					weight = 500000,
@@ -23408,7 +23637,7 @@ return {
 							weapon = "BarretM82",
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "762x51_sniper_ammo",
+							loot_def = "50bmg_sniper_ammo",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -23423,7 +23652,7 @@ return {
 							weapon = "BarretM82",
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "762x51_sniper_ammo",
+							loot_def = "50bmg_sniper_ammo",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -23438,7 +23667,7 @@ return {
 							weapon = "BarretM82",
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "762x51_sniper_ammo",
+							loot_def = "50bmg_sniper_ammo",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -23454,7 +23683,7 @@ return {
 							weapon = "BarretM82",
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "762x51_sniper_ammo",
+							loot_def = "50bmg_sniper_ammo",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -24834,7 +25063,7 @@ return {
 							stack_min = 1,
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "556_ar_ammo_ap",
+							loot_def = "57_smg_ammo_ap",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -24849,7 +25078,7 @@ return {
 							weapon = "FiveSeven",
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "556_ar_ammo",
+							loot_def = "57_smg_ammo",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -24864,7 +25093,7 @@ return {
 							weapon = "FiveSeven",
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "556_ar_ammo_ap",
+							loot_def = "57_smg_ammo_ap",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -24879,7 +25108,7 @@ return {
 							weapon = "FiveSeven",
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "556_ar_ammo_ap",
+							loot_def = "57_smg_ammo_ap",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -25317,7 +25546,7 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Conversion_Gewehr",
+								"JAZZ_K98_ModernKit",
 								"JAZZ_CombatScope_2x",
 							},
 							weapon = "Gewehr98",
@@ -25333,7 +25562,7 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Conversion_Gewehr",
+								"JAZZ_K98_ModernKit",
 								"JAZZ_CombatScope_2x",
 							},
 							weapon = "Gewehr98",
@@ -25349,7 +25578,7 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Conversion_Gewehr",
+								"JAZZ_K98_ModernKit",
 								"JAZZ_CombatScope_2x",
 							},
 							weapon = "Gewehr98",
@@ -25566,7 +25795,7 @@ return {
 							stack_min = 1,
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "45cal_pistol_ammo",
+							loot_def = "50ae_pistol_ammo",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -25580,7 +25809,7 @@ return {
 							stack_min = 1,
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "45cal_pistol_ammo",
+							loot_def = "50ae_pistol_ammo",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -25594,7 +25823,7 @@ return {
 							stack_min = 1,
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "45cal_pistol_ammo",
+							loot_def = "50ae_pistol_ammo",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -26339,6 +26568,7 @@ return {
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
 							"JAZZ_M14_SniperKit",
+							"JAZZ_Rail_M14",
 							"JAZZ_CombatScope_2x",
 						},
 							weapon = "M14SAW",
@@ -26355,6 +26585,7 @@ return {
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
 							"JAZZ_M14_SniperKit",
+							"JAZZ_Rail_M14",
 							"JAZZ_CombatScope_2x",
 						},
 							weapon = "M14SAW",
@@ -26371,6 +26602,7 @@ return {
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
 							"JAZZ_M14_SniperKit",
+							"JAZZ_Rail_M14",
 							"JAZZ_CombatScope_ACOG",
 						},
 							weapon = "M14SAW",
@@ -26387,6 +26619,7 @@ return {
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
 							"JAZZ_M14_SniperKit",
+							"JAZZ_Rail_M14",
 							"JAZZ_Scope_6x",
 						},
 							weapon = "M14SAW",
@@ -28005,6 +28238,7 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
+								"JAZZ_Rail_MP5K",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_MagLarge_50_MP5",
 							},
@@ -28021,6 +28255,7 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
+								"JAZZ_Rail_MP5K",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_MagLarge_50_MP5",
 							},
@@ -28052,6 +28287,7 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
+								"JAZZ_Rail_MP5K",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_MagLarge_50_MP5",
 							},
@@ -28068,6 +28304,7 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
+								"JAZZ_Rail_MP5K",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_PistolSuppressor",
 								"JAZZ_MagLarge_50_MP5",
@@ -28085,6 +28322,7 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
+								"JAZZ_Rail_MP5K",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_PistolSuppressor",
 								"JAZZ_MagLarge_50_MP5",
@@ -28130,6 +28368,7 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
+								"JAZZ_Rail_MP5K",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_MagLarge_50_MP5",
 							},
@@ -28146,6 +28385,7 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
+								"JAZZ_Rail_MP5K",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_MagLarge_50_MP5",
 							},
@@ -28177,6 +28417,7 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
+								"JAZZ_Rail_MP5K",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_MagLarge_50_MP5",
 							},
@@ -28193,6 +28434,7 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
+								"JAZZ_Rail_MP5K",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_PistolSuppressor",
 								"JAZZ_MagLarge_50_MP5",
@@ -28210,6 +28452,7 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
+								"JAZZ_Rail_MP5K",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_PistolSuppressor",
 								"JAZZ_MagLarge_50_MP5",
@@ -28275,7 +28518,6 @@ return {
 								"JAZZ_Rail_MP5K",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_MagLarge_50_MP5",
-								"JAZZ_LaserDot",
 							},
 							weapon = "MP5K",
 						}),
@@ -28290,7 +28532,8 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_LaserDot",
+								"JAZZ_Rail_MP5K",
+								"JAZZ_Reflex_Open",
 								"JAZZ_MagLarge_50_MP5",
 							},
 							weapon = "MP5K",
@@ -28308,7 +28551,6 @@ return {
 							upgrades = {
 								"JAZZ_Rail_MP5K",
 								"JAZZ_Reflex_Aimpoint5000",
-								"JAZZ_LaserDot",
 								"JAZZ_MagLarge_50_MP5",
 							},
 							weapon = "MP5K",
@@ -28346,7 +28588,6 @@ return {
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_ImprovisedSuppressor",
 								"JAZZ_MagLarge_50_MP5",
-								"JAZZ_LaserDot",
 							},
 							weapon = "MP5K",
 						}),
@@ -28389,6 +28630,7 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
+								"JAZZ_Rail_MP5K",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_MagLarge_50_MP5",
 							},
@@ -28405,6 +28647,7 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
+								"JAZZ_Rail_MP5K",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_MagLarge_50_MP5",
 								"JAZZ_SuppressorIntegrated",
@@ -28452,6 +28695,7 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
+								"JAZZ_Rail_MP5K",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_MagLarge_50_MP5",
 							},
@@ -28468,6 +28712,7 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
+								"JAZZ_Rail_MP5K",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_SuppressorIntegrated",
 								"JAZZ_MagLarge_50_MP5",
@@ -28485,6 +28730,7 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
+								"JAZZ_Rail_MP5K",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_MagLarge_50_MP5",
 								"JAZZ_SuppressorIntegrated",
@@ -28507,7 +28753,7 @@ return {
 							weapon = "MP7",
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "545_ar_ammo_ap",
+							loot_def = "46_smg_ammo_ap",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -28523,7 +28769,7 @@ return {
 							weapon = "MP7",
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "545_ar_ammo_ap",
+							loot_def = "46_smg_ammo_ap",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -28537,7 +28783,7 @@ return {
 							stack_min = 1,
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "545_ar_ammo",
+							loot_def = "46_smg_ammo",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -28551,7 +28797,7 @@ return {
 							stack_min = 1,
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "545_ar_ammo_ap",
+							loot_def = "46_smg_ammo_ap",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -28566,7 +28812,7 @@ return {
 							weapon = "MP7",
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "545_ar_ammo_ap",
+							loot_def = "46_smg_ammo_ap",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -28582,7 +28828,7 @@ return {
 							weapon = "MP7",
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "545_ar_ammo_ap",
+							loot_def = "46_smg_ammo_ap",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -28598,7 +28844,7 @@ return {
 							weapon = "MP7",
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "545_ar_ammo_ap",
+							loot_def = "46_smg_ammo_ap",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -29523,7 +29769,7 @@ return {
 							stack_min = 1,
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "556_ar_ammo_ap",
+							loot_def = "57_smg_ammo_ap",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -29539,7 +29785,7 @@ return {
 							weapon = "P90",
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "556_ar_ammo_ap",
+							loot_def = "57_smg_ammo_ap",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -29554,7 +29800,7 @@ return {
 							weapon = "P90",
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "556_ar_ammo",
+							loot_def = "57_smg_ammo",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -29569,7 +29815,7 @@ return {
 							weapon = "P90",
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "556_ar_ammo_ap",
+							loot_def = "57_smg_ammo_ap",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -29584,7 +29830,7 @@ return {
 							weapon = "P90",
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "556_ar_ammo_ap",
+							loot_def = "57_smg_ammo_ap",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -29600,7 +29846,7 @@ return {
 							weapon = "P90",
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "556_ar_ammo_ap",
+							loot_def = "57_smg_ammo_ap",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -29616,7 +29862,7 @@ return {
 							weapon = "P90",
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "556_ar_ammo_ap",
+							loot_def = "57_smg_ammo_ap",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -30237,6 +30483,7 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
+								"JAZZ_R870_TacticalKit",
 								"JAZZ_Rail_R870",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_LaserDot",
@@ -77434,7 +77681,7 @@ PlaceObj('LootEntryLootDef', {
 									weapon = "FRF2",
 								}),
 								PlaceObj('LootEntryLootDef', {
-									loot_def = "Army_762x51_Sniper",
+									loot_def = "75mm_rifle_ammo",
 								}),
 							}),
 							PlaceObj('ModItemLootDef', {
@@ -79729,6 +79976,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 							PlaceObj('LootEntryUpgradedWeapon', {
 								drop_chance_mod = 0,
 								upgrades = {
+									"JAZZ_Rail_MP5K",
 									"JAZZ_CombatScope_2x",
 								},
 								weapon = "MP5A2",
@@ -79742,8 +79990,9 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 							PlaceObj('LootEntryUpgradedWeapon', {
 								drop_chance_mod = 0,
 								upgrades = {
+									"JAZZ_Rail_MP5K",
 									"JAZZ_CombatScope_2x",
-									"JAZZ_StockLightUnFolded",
+									"JAZZ_MP5_StockSliding",
 								},
 								weapon = "MP5A4",
 							}),
@@ -79756,7 +80005,8 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 							PlaceObj('LootEntryUpgradedWeapon', {
 								drop_chance_mod = 0,
 								upgrades = {
-									"JAZZ_LaserDot",
+									"JAZZ_Rail_MP5K",
+									"JAZZ_Reflex_Open",
 								},
 								weapon = "MP5K",
 							}),
@@ -79977,7 +80227,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 								weapon = "P220",
 							}),
 							PlaceObj('LootEntryLootDef', {
-								loot_def = "Adonis_9X19",
+								loot_def = "Adonis_45ACP",
 							}),
 						}),
 						PlaceObj('ModItemLootDef', {
@@ -80561,6 +80811,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 							loot = "all",
 							PlaceObj('LootEntryUpgradedWeapon', {
 								upgrades = {
+									"JAZZ_Rail_MP5K",
 									"JAZZ_Reflex_Open",
 								},
 								weapon = "MP5A2",
@@ -80576,6 +80827,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 							loot = "all",
 							PlaceObj('LootEntryUpgradedWeapon', {
 								upgrades = {
+									"JAZZ_Rail_MP5K",
 									"JAZZ_Reflex_Eotech",
 								},
 								weapon = "MP5A4",
@@ -81440,6 +81692,9 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 							loot_def = "Adonis_Explosives",
 						}),
 						PlaceObj('LootEntryLootDef', {
+							loot_def = "40mm",
+						}),
+						PlaceObj('LootEntryLootDef', {
 							loot_def = "AdonisArmor_GuardianHeavy",
 						}),
 						PlaceObj('LootEntryLootDef', {
@@ -81470,6 +81725,9 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 						}),
 						PlaceObj('LootEntryLootDef', {
 							loot_def = "Adonis_Explosives",
+						}),
+						PlaceObj('LootEntryLootDef', {
+							loot_def = "40mm",
 						}),
 						PlaceObj('LootEntryLootDef', {
 							loot_def = "AdonisArmor_UHMWPE_Set_Heavy",
@@ -82369,7 +82627,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 								item = "MP40",
 							}),
 							PlaceObj('LootEntryInventoryItem', {
-								item = "JAZZ_AMMO_45ACP_Crafted",
+								item = "JAZZ_AMMO_9x19_Crafted",
 								stack_min = 50,
 							}),
 						}),
@@ -82773,7 +83031,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 							loot = "all",
 							PlaceObj('LootEntryInventoryItem', {
 								drop_chance_mod = 0,
-								item = "SKS",
+								item = "M1Garand",
 							}),
 							PlaceObj('LootEntryInventoryItem', {
 								item = "JAZZ_AMMO_3006_Match",
@@ -82786,7 +83044,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 							loot = "all",
 							PlaceObj('LootEntryInventoryItem', {
 								drop_chance_mod = 0,
-								item = "SKS",
+								item = "Mosin",
 							}),
 							PlaceObj('LootEntryInventoryItem', {
 								item = "JAZZ_AMMO_762x54_Crafted",
@@ -82799,7 +83057,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 							loot = "all",
 							PlaceObj('LootEntryInventoryItem', {
 								drop_chance_mod = 0,
-								item = "SKS",
+								item = "Gewehr98",
 							}),
 							PlaceObj('LootEntryInventoryItem', {
 								item = "JAZZ_AMMO_792_APIT",
@@ -82896,7 +83154,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 								item = "ZastavaM76",
 							}),
 							PlaceObj('LootEntryInventoryItem', {
-								item = "JAZZ_AMMO_762x54_Crafted",
+								item = "JAZZ_AMMO_792_FMJ",
 								stack_min = 50,
 							}),
 						}),
@@ -82927,7 +83185,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 							PlaceObj('LootEntryUpgradedWeapon', {
 								upgrades = {
 									"JAZZ_Conversion_Gewehr",
-									"JAZZ_Scope_ZF4",
+									"JAZZ_K98_ZF39",
 								},
 								weapon = "Gewehr98",
 							}),
@@ -83788,12 +84046,13 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
+								"JAZZ_Rail_MP5K",
 								"JAZZ_Reflex_Open",
 							},
 							weapon = "MP5A4",
 						}),
 						PlaceObj('LootEntryLootDef', {
-							loot_def = "Army_556_Elite",
+							loot_def = "Nazi_9x19",
 						}),
 					}),
 					PlaceObj('ModItemLootDef', {
@@ -84516,7 +84775,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 					}),
 					PlaceObj('LootEntryInventoryItem', {
 						drop_chance_mod = 0,
-						item = "JAZZ_AMMO_762x39_Army",
+						item = "JAZZ_AMMO_545_Army",
 						stack_max = 71,
 						stack_min = 71,
 					}),
@@ -84532,7 +84791,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 					}),
 					PlaceObj('LootEntryInventoryItem', {
 						drop_chance_mod = 0,
-						item = "JAZZ_AMMO_762x39_Army",
+						item = "JAZZ_AMMO_545_Army",
 						stack_max = 71,
 						stack_min = 71,
 					}),
@@ -85173,7 +85432,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 					}),
 					PlaceObj('LootEntryLootDef', {
 						amount_modifier = 2000000,
-						loot_def = "Drop_12gauge_Varied",
+						loot_def = "Drop_12gauge_Buckshot",
 					}),
 					PlaceObj('LootEntryLootDef', {
 						loot_def = "EnemyValuables",
@@ -85249,7 +85508,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 					id = "TheBeast",
 					loot = "all",
 					PlaceObj('LootEntryInventoryItem', {
-						item = "_556_HP",
+						item = "JAZZ_AMMO_556_Match",
 						stack_max = 120,
 						stack_min = 120,
 					}),
@@ -87815,6 +88074,14 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 				'name', "AIKeywords",
 				'CodeFileName', "Code/AIKeywords.lua",
 			}),
+			PlaceObj('ModItemCode', {
+				'name', "AICombatStance",
+				'CodeFileName', "Code/AICombatStance.lua",
+			}),
+			PlaceObj('ModItemCode', {
+				'name', "LegionMedicineLoadouts",
+				'CodeFileName', "Code/LegionMedicineLoadouts.lua",
+			}),
 			PlaceObj('ModItemAIArchetype', {
 				BaseAttackTargeting = set( "Arms", "Legs", "Torso" ),
 				BaseMovementWeight = 10,
@@ -88153,26 +88420,6 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 
 						'action_id', "RunAndGun",
 					}),
-					PlaceObj('AIActionMobileShot', {
-						'BiasId', "MobileShot",
-						'Weight', 200,
-						'Priority', true,
-						'OnActivationBiases', {
-							PlaceObj('AIBiasModification', {
-								'BiasId', "MobileShot",
-								'Effect', "disable",
-								'Period', 3,
-							}),
-							PlaceObj('AIBiasModification', {
-								'BiasId', "MobileShot",
-								'Value', -50,
-								'Period', 0,
-								'ApplyTo', "Team",
-							}),
-						},
-						'NotificationText', "",
-
-					}),
 					PlaceObj('AIActionThrowGrenade', {
 						'BiasId', "AssaultGrenadeThrow",
 						'Weight', 300,
@@ -88223,7 +88470,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 						},
 						'min_score', 100,
 						'MinDist', 3000,
-						'AllowedAoeTypes', set( "fire", "none", "smoke", "teargas", "toxicgas" ),
+						'AllowedAoeTypes', set( "fire", "none", "teargas", "toxicgas" ),
 					}),
 					PlaceObj('AIActionThrowGrenade', {
 						'BiasId', "SmokeGrenade",
@@ -88287,20 +88534,6 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 						'action_id', "Overwatch",
 					}),
 					PlaceObj('AIActionBasicAttack', nil),
-					PlaceObj('AIActionThrowFlare', {
-						'BiasId', "ThrowFlare",
-						'Weight', 350,
-						'OnActivationBiases', {
-							PlaceObj('AIBiasModification', {
-								'BiasId', "ThrowFlare",
-								'Effect', "disable",
-							}),
-						},
-						'team_score', -10,
-						'self_score_mod', 0,
-						'min_score', 0,
-						'MinDist', 1000,
-					}),
 					PlaceObj('AIActionThrowFlare', {
 						'BiasId', "ThrowFlare",
 						'Weight', 350,
@@ -88667,26 +88900,6 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 
 						'action_id', "RunAndGun",
 					}),
-					PlaceObj('AIActionMobileShot', {
-						'BiasId', "MobileShot",
-						'Weight', 200,
-						'Priority', true,
-						'OnActivationBiases', {
-							PlaceObj('AIBiasModification', {
-								'BiasId', "MobileShot",
-								'Effect', "disable",
-								'Period', 3,
-							}),
-							PlaceObj('AIBiasModification', {
-								'BiasId', "MobileShot",
-								'Value', -50,
-								'Period', 0,
-								'ApplyTo', "Team",
-							}),
-						},
-						'NotificationText', "",
-
-					}),
 					PlaceObj('AIActionThrowGrenade', {
 						'BiasId', "AssaultGrenadeThrow",
 						'Weight', 300,
@@ -88737,7 +88950,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 						},
 						'min_score', 100,
 						'MinDist', 3000,
-						'AllowedAoeTypes', set( "fire", "none", "smoke", "teargas", "toxicgas" ),
+						'AllowedAoeTypes', set( "fire", "none", "teargas", "toxicgas" ),
 					}),
 					PlaceObj('AIActionThrowGrenade', {
 						'BiasId', "SmokeGrenade",
@@ -88801,20 +89014,6 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 						'action_id', "Overwatch",
 					}),
 					PlaceObj('AIActionBasicAttack', nil),
-					PlaceObj('AIActionThrowFlare', {
-						'BiasId', "ThrowFlare",
-						'Weight', 350,
-						'OnActivationBiases', {
-							PlaceObj('AIBiasModification', {
-								'BiasId', "ThrowFlare",
-								'Effect', "disable",
-							}),
-						},
-						'team_score', -10,
-						'self_score_mod', 0,
-						'min_score', 0,
-						'MinDist', 1000,
-					}),
 					PlaceObj('AIActionThrowFlare', {
 						'BiasId', "ThrowFlare",
 						'Weight', 350,
@@ -89045,6 +89244,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 					}),
 				},
 				Comment = "Keywords: Flank, Explosives",
+				FallbackAction = "overwatch",
 				OptLocPolicies = {
 					PlaceObj('AIPolicyFlanking', {
 						'RequiredKeywords', {
@@ -89190,26 +89390,6 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 
 						'action_id', "RunAndGun",
 					}),
-					PlaceObj('AIActionMobileShot', {
-						'BiasId', "MobileShot",
-						'Weight', 200,
-						'Priority', true,
-						'OnActivationBiases', {
-							PlaceObj('AIBiasModification', {
-								'BiasId', "MobileShot",
-								'Effect', "disable",
-								'Period', 3,
-							}),
-							PlaceObj('AIBiasModification', {
-								'BiasId', "MobileShot",
-								'Value', -50,
-								'Period', 0,
-								'ApplyTo', "Team",
-							}),
-						},
-						'NotificationText', "",
-
-					}),
 					PlaceObj('AIActionThrowGrenade', {
 						'BiasId', "AssaultGrenadeThrow",
 						'Weight', 300,
@@ -89315,20 +89495,6 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 						'action_id', "Overwatch",
 					}),
 					PlaceObj('AIActionBasicAttack', nil),
-					PlaceObj('AIActionThrowFlare', {
-						'BiasId', "ThrowFlare",
-						'Weight', 350,
-						'OnActivationBiases', {
-							PlaceObj('AIBiasModification', {
-								'BiasId', "ThrowFlare",
-								'Effect', "disable",
-							}),
-						},
-						'team_score', -10,
-						'self_score_mod', 0,
-						'min_score', 0,
-						'MinDist', 1000,
-					}),
 					PlaceObj('AIActionThrowFlare', {
 						'BiasId', "ThrowFlare",
 						'Weight', 350,
@@ -89450,7 +89616,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 							PlaceObj('AIActionMGSetup', {
 								'Weight', 200,
 								'Priority', true,
-								'team_score', 10,
+								'team_score', 0,
 								'min_score', 100,
 								'cur_zone_mod', 70,
 							}),
@@ -89466,6 +89632,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 					}),
 				},
 				Comment = "Keywords: Flank, Explosives",
+				FallbackAction = "overwatch",
 				OptLocPolicies = {
 					PlaceObj('AIPolicyFlanking', {
 						'RequiredKeywords', {
@@ -89599,20 +89766,6 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 						'self_score_mod', 1000,
 						'MinDist', 3000,
 						'AllowedAoeTypes', set( "smoke" ),
-					}),
-					PlaceObj('AIActionThrowFlare', {
-						'BiasId', "ThrowFlare",
-						'Weight', 350,
-						'OnActivationBiases', {
-							PlaceObj('AIBiasModification', {
-								'BiasId', "ThrowFlare",
-								'Effect', "disable",
-							}),
-						},
-						'team_score', -10,
-						'self_score_mod', 0,
-						'min_score', 0,
-						'MinDist', 1000,
 					}),
 					PlaceObj('AIActionThrowFlare', {
 						'BiasId', "ThrowFlare",
@@ -92806,7 +92959,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 				'elite', true,
 				'eliteCategory', "Legion",
 				'Affiliation', "Legion",
-				'StartingLevel', 6,
+				'StartingLevel', 12,
 				'villain', true,
 				'neutral_retaliate', true,
 				'AIKeywords', {
@@ -92899,7 +93052,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 				'elite', true,
 				'eliteCategory', "Foreigners",
 				'Affiliation', "Legion",
-				'StartingLevel', 8,
+				'StartingLevel', 16,
 				'villain', true,
 				'neutral_retaliate', true,
 				'AIKeywords', {
@@ -96696,26 +96849,6 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 
 						'action_id', "RunAndGun",
 					}),
-					PlaceObj('AIActionMobileShot', {
-						'BiasId', "MobileShot",
-						'Weight', 200,
-						'Priority', true,
-						'OnActivationBiases', {
-							PlaceObj('AIBiasModification', {
-								'BiasId', "MobileShot",
-								'Effect', "disable",
-								'Period', 3,
-							}),
-							PlaceObj('AIBiasModification', {
-								'BiasId', "MobileShot",
-								'Value', -50,
-								'Period', 0,
-								'ApplyTo', "Team",
-							}),
-						},
-						'NotificationText', "",
-
-					}),
 					PlaceObj('AIActionThrowGrenade', {
 						'BiasId', "AssaultGrenadeThrow",
 						'Weight', 300,
@@ -96766,7 +96899,7 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 						},
 						'min_score', 100,
 						'MinDist', 3000,
-						'AllowedAoeTypes', set( "fire", "none", "smoke", "teargas", "toxicgas" ),
+						'AllowedAoeTypes', set( "fire", "none", "teargas", "toxicgas" ),
 					}),
 					PlaceObj('AIActionThrowGrenade', {
 						'BiasId', "SmokeGrenade",
@@ -96830,20 +96963,6 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 						'action_id', "Overwatch",
 					}),
 					PlaceObj('AIActionBasicAttack', nil),
-					PlaceObj('AIActionThrowFlare', {
-						'BiasId', "ThrowFlare",
-						'Weight', 350,
-						'OnActivationBiases', {
-							PlaceObj('AIBiasModification', {
-								'BiasId', "ThrowFlare",
-								'Effect', "disable",
-							}),
-						},
-						'team_score', -10,
-						'self_score_mod', 0,
-						'min_score', 0,
-						'MinDist', 1000,
-					}),
 					PlaceObj('AIActionThrowFlare', {
 						'BiasId', "ThrowFlare",
 						'Weight', 350,
@@ -97210,26 +97329,6 @@ PlaceObj('ModItemAIArchetype', {
 
 						'action_id', "RunAndGun",
 					}),
-					PlaceObj('AIActionMobileShot', {
-						'BiasId', "MobileShot",
-						'Weight', 200,
-						'Priority', true,
-						'OnActivationBiases', {
-							PlaceObj('AIBiasModification', {
-								'BiasId', "MobileShot",
-								'Effect', "disable",
-								'Period', 3,
-							}),
-							PlaceObj('AIBiasModification', {
-								'BiasId', "MobileShot",
-								'Value', -50,
-								'Period', 0,
-								'ApplyTo', "Team",
-							}),
-						},
-						'NotificationText', "",
-
-					}),
 					PlaceObj('AIActionThrowGrenade', {
 						'BiasId', "AssaultGrenadeThrow",
 						'Weight', 300,
@@ -97280,7 +97379,7 @@ PlaceObj('ModItemAIArchetype', {
 						},
 						'min_score', 100,
 						'MinDist', 3000,
-						'AllowedAoeTypes', set( "fire", "none", "smoke", "teargas", "toxicgas" ),
+						'AllowedAoeTypes', set( "fire", "none", "teargas", "toxicgas" ),
 					}),
 					PlaceObj('AIActionThrowGrenade', {
 						'BiasId', "SmokeGrenade",
@@ -97344,20 +97443,6 @@ PlaceObj('ModItemAIArchetype', {
 						'action_id', "Overwatch",
 					}),
 					PlaceObj('AIActionBasicAttack', nil),
-					PlaceObj('AIActionThrowFlare', {
-						'BiasId', "ThrowFlare",
-						'Weight', 350,
-						'OnActivationBiases', {
-							PlaceObj('AIBiasModification', {
-								'BiasId', "ThrowFlare",
-								'Effect', "disable",
-							}),
-						},
-						'team_score', -10,
-						'self_score_mod', 0,
-						'min_score', 0,
-						'MinDist', 1000,
-					}),
 					PlaceObj('AIActionThrowFlare', {
 						'BiasId', "ThrowFlare",
 						'Weight', 350,
@@ -97588,6 +97673,7 @@ PlaceObj('ModItemAIArchetype', {
 					}),
 				},
 				Comment = "Keywords: Flank, Explosives",
+				FallbackAction = "overwatch",
 				OptLocPolicies = {
 					PlaceObj('AIPolicyFlanking', {
 						'RequiredKeywords', {
@@ -97733,26 +97819,6 @@ PlaceObj('ModItemAIArchetype', {
 
 						'action_id', "RunAndGun",
 					}),
-					PlaceObj('AIActionMobileShot', {
-						'BiasId', "MobileShot",
-						'Weight', 200,
-						'Priority', true,
-						'OnActivationBiases', {
-							PlaceObj('AIBiasModification', {
-								'BiasId', "MobileShot",
-								'Effect', "disable",
-								'Period', 3,
-							}),
-							PlaceObj('AIBiasModification', {
-								'BiasId', "MobileShot",
-								'Value', -50,
-								'Period', 0,
-								'ApplyTo', "Team",
-							}),
-						},
-						'NotificationText', "",
-
-					}),
 					PlaceObj('AIActionThrowGrenade', {
 						'BiasId', "AssaultGrenadeThrow",
 						'Weight', 300,
@@ -97872,20 +97938,6 @@ PlaceObj('ModItemAIArchetype', {
 						'min_score', 0,
 						'MinDist', 1000,
 					}),
-					PlaceObj('AIActionThrowFlare', {
-						'BiasId', "ThrowFlare",
-						'Weight', 350,
-						'OnActivationBiases', {
-							PlaceObj('AIBiasModification', {
-								'BiasId', "ThrowFlare",
-								'Effect', "disable",
-							}),
-						},
-						'team_score', -10,
-						'self_score_mod', 0,
-						'min_score', 0,
-						'MinDist', 1000,
-					}),
 					PlaceObj('AIActionShootLandmine', {
 						'min_score', 100,
 					}),
@@ -97991,7 +98043,7 @@ PlaceObj('ModItemAIArchetype', {
 						'SignatureActions', {
 							PlaceObj('AIActionMGSetup', {
 								'Priority', true,
-								'team_score', 10,
+								'team_score', 0,
 								'min_score', 100,
 								'cur_zone_mod', 1000,
 							}),
@@ -98007,6 +98059,7 @@ PlaceObj('ModItemAIArchetype', {
 					}),
 				},
 				Comment = "Keywords: Flank, Explosives",
+				FallbackAction = "overwatch",
 				OptLocPolicies = {
 					PlaceObj('AIPolicyFlanking', {
 						'RequiredKeywords', {
@@ -98140,20 +98193,6 @@ PlaceObj('ModItemAIArchetype', {
 						'self_score_mod', 1000,
 						'MinDist', 3000,
 						'AllowedAoeTypes', set( "smoke" ),
-					}),
-					PlaceObj('AIActionThrowFlare', {
-						'BiasId', "ThrowFlare",
-						'Weight', 350,
-						'OnActivationBiases', {
-							PlaceObj('AIBiasModification', {
-								'BiasId', "ThrowFlare",
-								'Effect', "disable",
-							}),
-						},
-						'team_score', -10,
-						'self_score_mod', 0,
-						'min_score', 0,
-						'MinDist', 1000,
 					}),
 					PlaceObj('AIActionThrowFlare', {
 						'BiasId', "ThrowFlare",
@@ -117455,6 +117494,7 @@ displayName]] "Legion Garrison"),
 					'Weight', 50,
 				}),
 				PlaceObj('AIPolicyProximity', {
+					'ScoreMode', "closer_better",
 					'Weight', 10,
 					'AllyPlannedPosition', true,
 					'TargetUnits', "allies",
@@ -117810,6 +117850,7 @@ displayName]] "Legion Garrison"),
 							'Weight', 10,
 						}),
 						PlaceObj('AIPolicyProximity', {
+							'ScoreMode', "closer_better",
 							'AllyPlannedPosition', true,
 							'TargetUnits', "allies",
 							'MinScore', 2,
@@ -117950,9 +117991,6 @@ displayName]] "Legion Garrison"),
 					'SignatureActions', {
 						PlaceObj('AIActionBandage', {
 							'Priority', true,
-							'RequiredKeywords', {
-								"Heal",
-							},
 							'MaxHp', 85,
 							'BleedingWeight', 300,
 							'SelfHealMod', 100,
@@ -118001,9 +118039,6 @@ displayName]] "Legion Garrison"),
 					'SignatureActions', {
 						PlaceObj('AIActionBandage', {
 							'Priority', true,
-							'RequiredKeywords', {
-								"Heal",
-							},
 							'MaxHp', 85,
 							'BleedingWeight', 300,
 							'SelfHealMod', 100,
@@ -118058,6 +118093,7 @@ displayName]] "Legion Garrison"),
 					'Label', "CloseToTeammates",
 					'EndTurnPolicies', {
 						PlaceObj('AIPolicyProximity', {
+							'ScoreMode', "closer_better",
 							'Weight', 200,
 							'TargetUnits', "allies",
 							'MinScore', 3,
@@ -118100,6 +118136,7 @@ displayName]] "Legion Garrison"),
 							'Weight', 10,
 						}),
 						PlaceObj('AIPolicyProximity', {
+							'ScoreMode', "closer_better",
 							'AllyPlannedPosition', true,
 							'TargetUnits', "allies",
 							'MinScore', 2,
@@ -118119,10 +118156,11 @@ displayName]] "Legion Garrison"),
 					'SelfHealMod', 100,
 				}),
 				PlaceObj('AIPolicyProximity', {
+					'ScoreMode', "closer_better",
 					'Weight', 50,
 					'AllyPlannedPosition', true,
 					'TargetUnits', "allies",
-					'TargetDist', "total",
+					'TargetDist', "average",
 					'MinScore', 40,
 				}),
 				PlaceObj('AIPolicyWeaponRange', {
@@ -118150,9 +118188,6 @@ displayName]] "Legion Garrison"),
 				}),
 				PlaceObj('AIActionBandage', {
 					'Priority', true,
-					'RequiredKeywords', {
-						"Heal",
-					},
 					'MaxHp', 85,
 					'BleedingWeight', 300,
 					'SelfHealMod', 100,
@@ -118194,9 +118229,6 @@ displayName]] "Legion Garrison"),
 					'SignatureActions', {
 						PlaceObj('AIActionBandage', {
 							'Priority', true,
-							'RequiredKeywords', {
-								"Heal",
-							},
 							'MaxHp', 85,
 							'BleedingWeight', 300,
 							'SelfHealMod', 100,
@@ -118212,9 +118244,6 @@ displayName]] "Legion Garrison"),
 					'BiasId', "Healer",
 					'Weight', 1000,
 					'Fallback', false,
-					'RequiredKeywords', {
-						"Heal_Low",
-					},
 					'Score', function (self, unit, proto_context, debug_data)
 						-- JAZZ-AI-MED-001: exclusive Healer when bleed / HP < 85%
 						if JazzAI_MedicHealBehaviorScore then
@@ -118247,9 +118276,6 @@ displayName]] "Legion Garrison"),
 					'SignatureActions', {
 						PlaceObj('AIActionBandage', {
 							'Priority', true,
-							'RequiredKeywords', {
-								"Heal",
-							},
 							'MaxHp', 85,
 							'BleedingWeight', 300,
 							'SelfHealMod', 100,
@@ -118364,6 +118390,7 @@ displayName]] "Legion Garrison"),
 						}),
 						PlaceObj('AIPolicyAttackAP', nil),
 						PlaceObj('AIPolicyProximity', {
+							'ScoreMode', "closer_better",
 							'Weight', 40,
 							'TargetUnits', "allies",
 							'TargetDist', "average",
@@ -118468,6 +118495,7 @@ displayName]] "Legion Garrison"),
 					'OptLocWeight', 200,
 					'EndTurnPolicies', {
 						PlaceObj('AIPolicyProximity', {
+							'ScoreMode', "closer_better",
 							'Weight', 80,
 							'TargetUnits', "allies",
 							'TargetDist', "average",
@@ -118493,6 +118521,7 @@ displayName]] "Legion Garrison"),
 					'Label', "CloseToTeammates",
 					'EndTurnPolicies', {
 						PlaceObj('AIPolicyProximity', {
+							'ScoreMode', "closer_better",
 							'Weight', 200,
 							'TargetUnits', "allies",
 							'MinScore', 3,
@@ -118523,6 +118552,7 @@ displayName]] "Legion Garrison"),
 					'RangeMax', 18,
 				}),
 				PlaceObj('AIPolicyProximity', {
+					'ScoreMode', "closer_better",
 					'Weight', 80,
 					'Required', true,
 					'TargetUnits', "allies",
@@ -118649,6 +118679,7 @@ displayName]] "Legion Garrison"),
 							'Weight', 50,
 						}),
 						PlaceObj('AIPolicyProximity', {
+							'ScoreMode', "closer_better",
 							'AllyPlannedPosition', true,
 							'TargetUnits', "allies",
 							'TargetDist', "average",
@@ -118832,6 +118863,7 @@ displayName]] "Legion Garrison"),
 							'RangeMax', 150,
 						}),
 						PlaceObj('AIPolicyProximity', {
+							'ScoreMode', "closer_better",
 							'Weight', 30,
 							'AllyPlannedPosition', true,
 							'TargetUnits', "allies",
@@ -118869,6 +118901,7 @@ displayName]] "Legion Garrison"),
 					'Label', "Be indoor",
 					'EndTurnPolicies', {
 						PlaceObj('AIPolicyProximity', {
+							'ScoreMode', "closer_better",
 							'Weight', 80,
 							'TargetUnits', "allies",
 							'TargetDist', "average",
@@ -118897,6 +118930,7 @@ displayName]] "Legion Garrison"),
 					'Label', "CloseToTeammates",
 					'EndTurnPolicies', {
 						PlaceObj('AIPolicyProximity', {
+							'ScoreMode', "closer_better",
 							'Weight', 300,
 							'TargetUnits', "allies",
 							'TargetDist', "average",
@@ -118933,12 +118967,14 @@ displayName]] "Legion Garrison"),
 				}),
 				PlaceObj('AIPolicyIndoorsOutdoors', nil),
 				PlaceObj('AIPolicyProximity', {
+					'ScoreMode', "closer_better",
 					'AllyPlannedPosition', true,
 					'TargetUnits', "allies",
 					'TargetDist', "average",
 					'MinScore', 50,
 				}),
 				PlaceObj('AIPolicyProximity', {
+					'ScoreMode', "closer_better",
 					'Weight', 1,
 					'AllyPlannedPosition', true,
 					'TargetUnits', "allies",
@@ -119201,6 +119237,7 @@ displayName]] "Legion Garrison"),
 					'Label', "Be indoor",
 					'EndTurnPolicies', {
 						PlaceObj('AIPolicyProximity', {
+							'ScoreMode', "closer_better",
 							'Weight', 80,
 							'TargetUnits', "allies",
 							'TargetDist', "average",
@@ -119229,6 +119266,7 @@ displayName]] "Legion Garrison"),
 					'Label', "CloseToTeammates",
 					'EndTurnPolicies', {
 						PlaceObj('AIPolicyProximity', {
+							'ScoreMode', "closer_better",
 							'Weight', 200,
 							'TargetUnits', "allies",
 							'TargetDist', "average",
@@ -119268,6 +119306,7 @@ displayName]] "Legion Garrison"),
 							'RangeMax', 60,
 						}),
 						PlaceObj('AIPolicyProximity', {
+							'ScoreMode', "closer_better",
 							'Weight', 30,
 							'AllyPlannedPosition', true,
 							'TargetUnits', "allies",
@@ -119343,6 +119382,7 @@ displayName]] "Legion Garrison"),
 					'ReserveAttackAP', true,
 				}),
 				PlaceObj('AIPolicyProximity', {
+					'ScoreMode', "closer_better",
 					'Weight', 70,
 					'AllyPlannedPosition', true,
 					'TargetUnits', "allies",
@@ -119601,6 +119641,7 @@ displayName]] "Legion Garrison"),
 				}),
 			},
 			Comment = "Keywords: Soldier, Sniper, Control, Ordnance, Smoke, Explosives",
+			FallbackAction = "overwatch",
 			MoveStance = "Crouch",
 			OptLocPolicies = {
 				PlaceObj('AIPolicyHighGround', {
@@ -119644,6 +119685,7 @@ displayName]] "Legion Garrison"),
 					'Weight', 50,
 				}),
 				PlaceObj('AIPolicyProximity', {
+					'ScoreMode', "closer_better",
 					'Weight', 50,
 					'AllyPlannedPosition', true,
 					'TargetUnits', "allies",
@@ -119774,6 +119816,7 @@ displayName]] "Legion Garrison"),
 							'Weight', 10,
 						}),
 						PlaceObj('AIPolicyProximity', {
+							'ScoreMode', "closer_better",
 							'Weight', 70,
 							'AllyPlannedPosition', true,
 							'TargetUnits', "allies",
@@ -119821,7 +119864,7 @@ displayName]] "Legion Garrison"),
 					'SignatureActions', {
 						PlaceObj('AIActionMGSetup', {
 							'Priority', true,
-							'team_score', 10,
+							'team_score', 0,
 							'min_score', 100,
 							'cur_zone_mod', 150,
 						}),
@@ -119955,7 +119998,7 @@ displayName]] "Legion Garrison"),
 					'Weight', 500,
 					'AvailableInState', set( "Day", "Night" ),
 					'enemy_score', 120,
-					'team_score', 10,
+					'team_score', 0,
 					'min_score', 100,
 					'cur_zone_mod', 200,
 				}),
@@ -120052,6 +120095,7 @@ displayName]] "Legion Garrison"),
 					'Weight', 40,
 				}),
 				PlaceObj('AIPolicyProximity', {
+					'ScoreMode', "closer_better",
 					'Weight', 150,
 					'AllyPlannedPosition', true,
 					'TargetUnits', "allies",
@@ -120214,6 +120258,7 @@ displayName]] "Legion Garrison"),
 					'TargetDist', 30,
 				}),
 				PlaceObj('AIPolicyProximity', {
+					'ScoreMode', "closer_better",
 					'Weight', 50,
 					'AllyPlannedPosition', true,
 					'TargetUnits', "allies",
@@ -120258,7 +120303,7 @@ displayName]] "Legion Garrison"),
 					},
 					'min_score', 100,
 					'MinDist', 3000,
-					'AllowedAoeTypes', set( "fire", "none", "smoke", "teargas", "toxicgas" ),
+					'AllowedAoeTypes', set( "fire", "none", "teargas", "toxicgas" ),
 				}),
 				PlaceObj('AIActionThrowGrenade', {
 					'BiasId', "Nova",
@@ -120371,6 +120416,7 @@ displayName]] "Legion Garrison"),
 					end,
 					'EndTurnPolicies', {
 						PlaceObj('AIPolicyProximity', {
+							'ScoreMode', "closer_better",
 							'Weight', 80,
 							'TargetUnits', "allies",
 							'TargetDist', "average",
@@ -120482,11 +120528,6 @@ displayName]] "Legion Garrison"),
 							'NotificationText', "",
 							'action_id', "RunAndGun",
 						}),
-						PlaceObj('AIActionMobileShot', {
-							'BiasId', "RunAndGun",
-							'Weight', 300,
-							'NotificationText', "",
-						}),
 						PlaceObj('AIActionThrowFlare', {
 							'team_score', -100,
 							'self_score_mod', 0,
@@ -120510,6 +120551,7 @@ displayName]] "Legion Garrison"),
 					'Weight', 30,
 				}),
 				PlaceObj('AIPolicyProximity', {
+					'ScoreMode', "closer_better",
 					'Weight', 10,
 					'AllyPlannedPosition', true,
 					'TargetUnits', "allies",
@@ -120531,10 +120573,6 @@ displayName]] "Legion Garrison"),
 					'NotificationText', "",
 
 					'action_id', "RunAndGun",
-				}),
-				PlaceObj('AIActionMobileShot', {
-					'NotificationText', "",
-
 				}),
 				PlaceObj('AIActionThrowGrenade', {
 					'BiasId', "AssaultGrenadeThrow",
@@ -120669,6 +120707,7 @@ displayName]] "Legion Garrison"),
 					end,
 					'EndTurnPolicies', {
 						PlaceObj('AIPolicyProximity', {
+							'ScoreMode', "closer_better",
 							'Weight', 80,
 							'TargetUnits', "allies",
 							'TargetDist', "average",
@@ -120782,10 +120821,6 @@ displayName]] "Legion Garrison"),
 							'NotificationText', "",
 							'action_id', "RunAndGun",
 						}),
-						PlaceObj('AIActionMobileShot', {
-							'BiasId', "RunAndGun",
-							'NotificationText', "",
-						}),
 						PlaceObj('AIActionThrowFlare', {
 							'team_score', -100,
 							'self_score_mod', 0,
@@ -120893,6 +120928,7 @@ displayName]] "Legion Garrison"),
 				}),
 				PlaceObj('AIPolicyIndoorsOutdoors', nil),
 				PlaceObj('AIPolicyProximity', {
+					'ScoreMode', "closer_better",
 					'Weight', 50,
 					'AllyPlannedPosition', true,
 					'TargetUnits', "allies",
@@ -120981,11 +121017,6 @@ displayName]] "Legion Garrison"),
 					'Weight', 15,
 					'NotificationText', "",
 				}),
-				PlaceObj('AIActionMobileShot', {
-					'Weight', 15,
-					'NotificationText', "",
-					'action_id', "RunAndGun",
-				}),
 			},
 			TargetScoreRandomization = 10,
 			group = "Simplified",
@@ -121014,6 +121045,7 @@ displayName]] "Legion Garrison"),
 					'Label', "Be indoor",
 					'EndTurnPolicies', {
 						PlaceObj('AIPolicyProximity', {
+							'ScoreMode', "closer_better",
 							'Weight', 80,
 							'TargetUnits', "allies",
 							'TargetDist', "average",
@@ -121101,6 +121133,7 @@ displayName]] "Legion Garrison"),
 					'Penalty', 10,
 				}),
 				PlaceObj('AIPolicyProximity', {
+					'ScoreMode', "closer_better",
 					'Weight', 50,
 					'AllyPlannedPosition', true,
 					'TargetUnits', "allies",
@@ -121116,12 +121149,6 @@ displayName]] "Legion Garrison"),
 			},
 			OptLocSearchRadius = 100,
 			SignatureActions = {
-				PlaceObj('AIActionMobileShot', {
-					'Priority', true,
-					'NotificationText', "",
-
-					'action_id', "RunAndGun",
-				}),
 				PlaceObj('AIActionMobileShot', {
 					'BiasId', "MobileShotID",
 					'Weight', 200,
@@ -121142,7 +121169,7 @@ displayName]] "Legion Garrison"),
 					},
 					'min_score', 100,
 					'MinDist', 3000,
-					'AllowedAoeTypes', set( "fire", "none", "smoke", "teargas", "toxicgas" ),
+					'AllowedAoeTypes', set( "fire", "none", "teargas", "toxicgas" ),
 				}),
 				PlaceObj('AIActionThrowGrenade', {
 					'BiasId', "Nova",
@@ -157003,7 +157030,7 @@ displayName]] "Legion Garrison"),
 			id = "Loot_JAZZ_AME_28",
 			loot = "all",
 		PlaceObj('LootEntryInventoryItem', { item = "BAR" }),
-		PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_30_FMJ", stack_min = 60, stack_max = 60 }),
+		PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_3006_FMJ", stack_min = 60, stack_max = 60 }),
 		PlaceObj('LootEntryInventoryItem', { item = "Knife" }),
 		PlaceObj('LootEntryInventoryItem', { item = "JAZZ_Bandage", stack_min = 1, stack_max = 1 }),
 		}),
@@ -157136,7 +157163,7 @@ displayName]] "Legion Garrison"),
 			id = "Loot_JAZZ_AME_41",
 			loot = "all",
 		PlaceObj('LootEntryInventoryItem', { item = "BAR" }),
-		PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_30_FMJ", stack_min = 80, stack_max = 80 }),
+		PlaceObj('LootEntryInventoryItem', { item = "JAZZ_AMMO_3006_FMJ", stack_min = 80, stack_max = 80 }),
 		PlaceObj('LootEntryInventoryItem', { item = "Knife" }),
 		PlaceObj('LootEntryInventoryItem', { item = "JAZZ_Bandage", stack_min = 1, stack_max = 1 }),
 		}),
