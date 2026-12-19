@@ -742,7 +742,7 @@ return {
 								QuestId = "JAZZ_LegionTier",
 							}),
 						},
-						item = "JAZZ_AMMO_9x19_FMJ",
+						item = "JAZZ_AMMO_9x18_FMJ",
 						stack_max = 90,
 						stack_min = 30,
 						weight = 10000,
@@ -814,7 +814,7 @@ return {
 								QuestId = "JAZZ_LegionTier",
 							}),
 						},
-						item = "JAZZ_AMMO_9x19_AP",
+						item = "JAZZ_AMMO_9x18_AP",
 						stack_max = 60,
 						stack_min = 30,
 						weight = 10000,
@@ -1294,7 +1294,7 @@ return {
 								QuestId = "JAZZ_LegionTier",
 							}),
 						},
-						item = "JAZZ_AMMO_9x19_FMJ",
+						item = "JAZZ_AMMO_9x18_FMJ",
 						stack_max = 150,
 						stack_min = 60,
 						weight = 10000,
@@ -1366,7 +1366,7 @@ return {
 								QuestId = "JAZZ_LegionTier",
 							}),
 						},
-						item = "JAZZ_AMMO_9x19_AP",
+						item = "JAZZ_AMMO_9x18_AP",
 						stack_max = 90,
 						stack_min = 60,
 						weight = 10000,
@@ -3368,7 +3368,7 @@ return {
 								QuestId = "JAZZ_LegionTier",
 							}),
 						},
-						item = "JAZZ_AMMO_762x51_Match",
+						item = "JAZZ_AMMO_762x54_APIT",
 						stack_max = 30,
 						stack_min = 15,
 						weight = 5000,
@@ -9649,7 +9649,7 @@ return {
 					loot = "all",
 					PlaceObj('LootEntryUpgradedWeapon', {
 						upgrades = {
-							"MagDrum_35-71",
+							"JAZZ_MagDrum_35_71",
 						},
 						weapon = "PPSH",
 					}),
@@ -10134,6 +10134,7 @@ return {
 						stack_min = 1,
 					}),
 					PlaceObj('LootEntryInventoryItem', {
+						condition = "Difficulty VeryHard",
 						item = "JAZZ_AMMO_9x18_FMJ",
 						stack_max = 40,
 						stack_min = 40,
@@ -10525,7 +10526,7 @@ return {
 					}),
 					PlaceObj('LootEntryUpgradedWeapon', {
 						upgrades = {
-							"MagDrum_30-50",
+							"JAZZ_MagDrum_30_50_THOMPSON",
 						},
 						weapon = "Thompson",
 					}),
@@ -12265,7 +12266,7 @@ return {
 						weapon = "DesertEagle",
 					}),
 					PlaceObj('LootEntryInventoryItem', {
-						item = "JAZZ_AMMO_44CAL_FMJ",
+						item = "JAZZ_AMMO_50AE_FMJ",
 						stack_max = 24,
 						stack_min = 24,
 					}),
@@ -12573,7 +12574,7 @@ return {
 						upgrades = {
 							"JAZZ_BarrelHeavy",
 							"JAZZ_Bipod",
-							"JAZZ_MagLarge_20_30",
+							"JAZZ_MagLarge_20_30_FAL",
 						},
 						weapon = "FNFAL",
 					}),
@@ -12842,8 +12843,17 @@ return {
 						item = "IvanUshanka",
 					}),
 					PlaceObj('LootEntryInventoryItem', {
+						condition = "Difficulty VeryHard",
 						guaranteed = true,
 						item = "JAZZ_AMMO_40mmFlashbangGrenade",
+						stack_max = 3,
+						stack_min = 3,
+					}),
+					PlaceObj('LootEntryInventoryItem', {
+						condition = "Difficulty VeryHard",
+						guaranteed = true,
+						item = "JAZZ_AMMO_VOG25",
+						negate = true,
 						stack_max = 3,
 						stack_min = 3,
 					}),
@@ -12915,7 +12925,7 @@ return {
 					PlaceObj('LootEntryUpgradedWeapon', {
 						upgrades = {
 							"JAZZ_Compensator",
-							"JAZZ_MagNormalFine",
+							"JAZZ_MagNormal",
 						},
 						weapon = "HiPower",
 					}),
@@ -12924,7 +12934,7 @@ return {
 						negate = true,
 						upgrades = {
 							"JAZZ_Compensator",
-							"JAZZ_MagNormalFine",
+							"JAZZ_MagNormal",
 						},
 						weapon = "HiPower",
 					}),
@@ -13039,12 +13049,6 @@ return {
 						item = "Personal_Vicki_CustomTools",
 						stack_max = 1,
 						stack_min = 1,
-					}),
-					PlaceObj('LootEntryInventoryItem', {
-						Double = true,
-						item = "JAZZ_AMMO_9x19_FMJ",
-						stack_max = 60,
-						stack_min = 60,
 					}),
 					PlaceObj('LootEntryInventoryItem', {
 						item = "Wirecutter",
@@ -15703,7 +15707,7 @@ return {
 						stack_min = 90,
 					}),
 					PlaceObj('LootEntryInventoryItem', {
-						item = "JAZZ_AMMO_40mmFragGrenade",
+						item = "JAZZ_AMMO_VOG25",
 						stack_max = 3,
 						stack_min = 3,
 					}),
@@ -15958,6 +15962,60 @@ return {
 					PlaceObj('LootEntryInventoryItem', { item = "JAZZ_Bandage", stack_min = 1, stack_max = 1 }),
 				}),
 				PlaceObj('ModItemLootDef', {
+					group = "Default",
+					id = "SkillMagazine_TwoRandom",
+					PlaceObj('LootEntryInventoryItem', {
+						item = "SkillMag_Agility",
+						stack_max = 1,
+						stack_min = 1,
+					}),
+					PlaceObj('LootEntryInventoryItem', {
+						item = "SkillMag_Dexterity",
+						stack_max = 1,
+						stack_min = 1,
+					}),
+					PlaceObj('LootEntryInventoryItem', {
+						item = "SkillMag_Explosives",
+						stack_max = 1,
+						stack_min = 1,
+					}),
+					PlaceObj('LootEntryInventoryItem', {
+						item = "SkillMag_Health",
+						stack_max = 1,
+						stack_min = 1,
+					}),
+					PlaceObj('LootEntryInventoryItem', {
+						item = "SkillMag_Leadership",
+						stack_max = 1,
+						stack_min = 1,
+					}),
+					PlaceObj('LootEntryInventoryItem', {
+						item = "SkillMag_Marksmanship",
+						stack_max = 1,
+						stack_min = 1,
+					}),
+					PlaceObj('LootEntryInventoryItem', {
+						item = "SkillMag_Mechanical",
+						stack_max = 1,
+						stack_min = 1,
+					}),
+					PlaceObj('LootEntryInventoryItem', {
+						item = "SkillMag_Medical",
+						stack_max = 1,
+						stack_min = 1,
+					}),
+					PlaceObj('LootEntryInventoryItem', {
+						item = "SkillMag_Strength",
+						stack_max = 1,
+						stack_min = 1,
+					}),
+					PlaceObj('LootEntryInventoryItem', {
+						item = "SkillMag_Wisdom",
+						stack_max = 1,
+						stack_min = 1,
+					}),
+				}),
+				PlaceObj('ModItemLootDef', {
 					Comment = "merc",
 					group = "Mercs",
 					id = "Len25",
@@ -15980,7 +16038,9 @@ return {
 						stack_min = 28,
 					}),
 					PlaceObj('LootEntryLootDef', {
-						amount_modifier = 3000000,
+						loot_def = "SkillMagazine_TwoRandom",
+					}),
+					PlaceObj('LootEntryLootDef', {
 						loot_def = "SkillMagazine_TwoRandom",
 					}),
 					PlaceObj('LootEntryInventoryItem', {
