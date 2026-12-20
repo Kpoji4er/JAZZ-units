@@ -5326,7 +5326,6 @@ return {
 					loot = "all",
 					PlaceObj('LootEntryUpgradedWeapon', {
 						upgrades = {
-							"JAZZ_Dovetail_Val",
 							"JAZZ_Scope_PSO",
 						},
 						weapon = "VSS",
@@ -5361,7 +5360,6 @@ return {
 					}),
 					PlaceObj('LootEntryUpgradedWeapon', {
 						upgrades = {
-							"JAZZ_Dovetail_Val",
 							"JAZZ_Reflex_Cobra",
 						},
 						weapon = "AS_Val",
@@ -6208,6 +6206,7 @@ return {
 					loot = "all",
 					PlaceObj('LootEntryUpgradedWeapon', {
 						upgrades = {
+							"JAZZ_M14_SniperKit",
 							"JAZZ_Rail_M14",
 							"JAZZ_Reflex_Closed",
 						},
@@ -6225,6 +6224,7 @@ return {
 					loot = "all",
 					PlaceObj('LootEntryUpgradedWeapon', {
 						upgrades = {
+							"JAZZ_M14_SniperKit",
 							"JAZZ_Rail_M14",
 							"JAZZ_CombatScope_2x",
 						},
@@ -6932,7 +6932,6 @@ return {
 					loot = "all",
 					PlaceObj('LootEntryUpgradedWeapon', {
 						upgrades = {
-							"JAZZ_Dovetail_SVD",
 							"JAZZ_Rail_NATO_SVD",
 							"JAZZ_Scope_12x",
 						},
@@ -23226,7 +23225,6 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Dovetail_Val",
 								"JAZZ_Rail_NATO_Val",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_MagLarge_10_20_VAL",
@@ -23244,7 +23242,6 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Dovetail_Val",
 								"JAZZ_Rail_NATO_Val",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_MagLarge_10_20_VAL",
@@ -23264,7 +23261,6 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Dovetail_Val",
 								"JAZZ_Rail_NATO_Val",
 								"JAZZ_LaserDot",
 								"JAZZ_MagLarge_10_20_VAL",
@@ -23282,7 +23278,6 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Dovetail_Val",
 								"JAZZ_Rail_NATO_Val",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_SuppressorIntegrated",
@@ -23300,7 +23295,6 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Dovetail_Val",
 								"JAZZ_Rail_NATO_Val",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_SuppressorIntegrated",
@@ -23320,7 +23314,6 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Dovetail_Val",
 								"JAZZ_Rail_NATO_Val",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_MagLarge_10_20_VAL",
@@ -23340,7 +23333,6 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Dovetail_Val",
 								"JAZZ_Rail_NATO_Val",
 								"JAZZ_CombatScope_ACOG",
 							},
@@ -24674,7 +24666,6 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Dovetail_SVD",
 								"JAZZ_Rail_NATO_SVD",
 								"JAZZ_Scope_12x",
 							},
@@ -24691,7 +24682,6 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Dovetail_SVD",
 								"JAZZ_Rail_NATO_SVD",
 								"JAZZ_Scope_12x",
 							},
@@ -24708,7 +24698,6 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Dovetail_SVD",
 								"JAZZ_Rail_NATO_SVD",
 								"JAZZ_CombatScope_ACOG",
 							},
@@ -24725,7 +24714,6 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Dovetail_SVD",
 								"JAZZ_Rail_NATO_SVD",
 								"JAZZ_Scope_6x",
 								"JAZZ_Bipod",
@@ -26275,6 +26263,7 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
+								"JAZZ_M14_SniperKit",
 								"JAZZ_Rail_M14",
 								"JAZZ_CombatScope_2x",
 							},
@@ -26291,6 +26280,7 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
+								"JAZZ_M14_SniperKit",
 								"JAZZ_Rail_M14",
 								"JAZZ_CombatScope_2x",
 							},
@@ -32914,7 +32904,6 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Dovetail_Val",
 								"JAZZ_Rail_NATO_Val",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_MagLarge_10_20_VAL",
@@ -32932,7 +32921,6 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Dovetail_Val",
 								"JAZZ_Rail_NATO_Val",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_MagLarge_10_20_VAL",
@@ -32950,7 +32938,6 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Dovetail_Val",
 								"JAZZ_Rail_NATO_Val",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_MagLarge_10_20_VAL",
@@ -32983,7 +32970,6 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Dovetail_Val",
 								"JAZZ_Rail_NATO_Val",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_MagLarge_10_20_VAL",
@@ -33001,7 +32987,6 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Dovetail_Val",
 								"JAZZ_Rail_NATO_Val",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_MagLarge_10_20_VAL",
@@ -33019,7 +33004,6 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Dovetail_Val",
 								"JAZZ_Rail_NATO_Val",
 								"JAZZ_Reflex_Aimpoint5000",
 								"JAZZ_MagLarge_10_20_VAL",
@@ -33037,7 +33021,6 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Dovetail_Val",
 								"JAZZ_Rail_NATO_Val",
 								"JAZZ_CombatScope_2x",
 							},
@@ -33054,7 +33037,6 @@ return {
 						loot = "all",
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Dovetail_Val",
 								"JAZZ_Rail_NATO_Val",
 								"JAZZ_CombatScope_2x",
 							},
@@ -77780,7 +77762,6 @@ PlaceObj('LootEntryLootDef', {
 								loot = "all",
 								PlaceObj('LootEntryUpgradedWeapon', {
 									upgrades = {
-										"JAZZ_Dovetail_SVD",
 										"JAZZ_Rail_NATO_SVD",
 										"JAZZ_Scope_12x",
 									},
@@ -77797,7 +77778,6 @@ PlaceObj('LootEntryLootDef', {
 								loot = "all",
 								PlaceObj('LootEntryUpgradedWeapon', {
 									upgrades = {
-										"JAZZ_Dovetail_SVD",
 										"JAZZ_Rail_NATO_SVD",
 										"JAZZ_Scope_12x",
 										"JAZZ_StockLight",
@@ -77815,7 +77795,6 @@ PlaceObj('LootEntryLootDef', {
 								loot = "all",
 								PlaceObj('LootEntryUpgradedWeapon', {
 									upgrades = {
-										"JAZZ_Dovetail_SVD",
 										"JAZZ_NightScope_NSPU",
 									},
 									weapon = "DragunovSVD",
@@ -77831,7 +77810,6 @@ PlaceObj('LootEntryLootDef', {
 								loot = "all",
 								PlaceObj('LootEntryUpgradedWeapon', {
 									upgrades = {
-										"JAZZ_Dovetail_SVD",
 										"JAZZ_NightScope_NSPU",
 										"JAZZ_StockLight",
 									},
@@ -78149,7 +78127,6 @@ PlaceObj('LootEntryLootDef', {
 								loot = "all",
 								PlaceObj('LootEntryUpgradedWeapon', {
 									upgrades = {
-										"JAZZ_Dovetail_Val",
 										"JAZZ_Reflex_Cobra",
 									},
 									weapon = "AS_Val",
@@ -78165,7 +78142,6 @@ PlaceObj('LootEntryLootDef', {
 								loot = "all",
 								PlaceObj('LootEntryUpgradedWeapon', {
 									upgrades = {
-										"JAZZ_Dovetail_Val",
 										"JAZZ_Reflex_PKAS",
 									},
 									weapon = "AS_Val",
@@ -78181,7 +78157,6 @@ PlaceObj('LootEntryLootDef', {
 								loot = "all",
 								PlaceObj('LootEntryUpgradedWeapon', {
 									upgrades = {
-										"JAZZ_Dovetail_Val",
 										"JAZZ_Scope_PSO",
 									},
 									weapon = "AS_Val",
@@ -78197,7 +78172,6 @@ PlaceObj('LootEntryLootDef', {
 								loot = "all",
 								PlaceObj('LootEntryUpgradedWeapon', {
 									upgrades = {
-										"JAZZ_Dovetail_Val",
 										"JAZZ_Rail_NATO_Val",
 										"JAZZ_CombatScope_ACOG",
 									},
@@ -83160,7 +83134,6 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 							}),
 							PlaceObj('LootEntryUpgradedWeapon', {
 								upgrades = {
-									"JAZZ_Dovetail_Val",
 									"JAZZ_Scope_PSO",
 								},
 								weapon = "VSS",
@@ -83475,7 +83448,6 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 						}),
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Dovetail_Val",
 								"JAZZ_Rail_NATO_Val",
 								"JAZZ_Reflex_Eotech",
 							},
@@ -83519,7 +83491,6 @@ PlaceObj('LootEntryLootDef',{loot_def="Adonis_F2000",weight=2000}),
 						PlaceObj('LootEntryInventoryItem', { item = "JAZZ_Morphine", stack_min = 1, stack_max = 1, drop_chance = 25 }),
 						PlaceObj('LootEntryUpgradedWeapon', {
 							upgrades = {
-								"JAZZ_Dovetail_Val",
 								"JAZZ_Scope_PSO",
 							},
 							weapon = "VSS",
